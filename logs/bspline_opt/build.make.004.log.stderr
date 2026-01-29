@@ -1,0 +1,32 @@
+In file included from /home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:1:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/include/bspline_opt/uniform_bspline.h:60:50: error: ‘vector’ in namespace ‘std’ does not name a template type
+   60 |                                       const std::vector<Eigen::Vector3d> &point_set,
+      |                                                  ^~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/include/bspline_opt/uniform_bspline.h:7:1: note: ‘std::vector’ is defined in header ‘<vector>’; did you forget to ‘#include <vector>’?
+    6 | #include <iostream>
+  +++ |+#include <vector>
+    7 | 
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/include/bspline_opt/uniform_bspline.h:60:56: error: expected ‘,’ or ‘...’ before ‘<’ token
+   60 |                                       const std::vector<Eigen::Vector3d> &point_set,
+      |                                                        ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:213:8: error: no declaration matches ‘void ego_planner::UniformBspline::parameterizeToBspline(const double&, const std::vector<Eigen::Matrix<double, 3, 1> >&, const std::vector<Eigen::Matrix<double, 3, 1> >&, Eigen::MatrixXd&)’
+  213 |   void UniformBspline::parameterizeToBspline(const double &ts, const vector<Eigen::Vector3d> &point_set,
+      |        ^~~~~~~~~~~~~~
+In file included from /home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:1:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/include/bspline_opt/uniform_bspline.h:59:17: note: candidate is: ‘static void ego_planner::UniformBspline::parameterizeToBspline(const double&, int)’
+   59 |     static void parameterizeToBspline(const double &ts,
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/include/bspline_opt/uniform_bspline.h:14:9: note: ‘class ego_planner::UniformBspline’ defined here
+   14 |   class UniformBspline
+      |         ^~~~~~~~~~~~~~
+make[2]: *** [CMakeFiles/bspline_opt.dir/build.make:76: CMakeFiles/bspline_opt.dir/src/uniform_bspline.cpp.o] Error 1
+make[2]: *** Waiting for unfinished jobs....
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/bspline_optimizer.cpp: In member function ‘std::vector<std::vector<Eigen::Matrix<double, 3, 1> > > ego_planner::BsplineOptimizer::initControlPoints(Eigen::MatrixXd&, bool)’:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/bspline_optimizer.cpp:61:16: warning: ‘out_id’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+   61 |     int in_id, out_id;
+      |                ^~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/bspline_optimizer.cpp:61:9: warning: ‘in_id’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+   61 |     int in_id, out_id;
+      |         ^~~~~
+make[1]: *** [CMakeFiles/Makefile2:83: CMakeFiles/bspline_opt.dir/all] Error 2
+make: *** [Makefile:91: all] Error 2

@@ -1,0 +1,94 @@
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp: In member function ‘void SDFMap::updateESDF3d()’:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:352:5: warning: this ‘for’ clause does not guard... [-Wmisleading-indentation]
+  352 |     for (int y = esdf_min_(1); y <= esdf_max_(1); ++y)
+      |     ^~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:363:7: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘for’
+  363 |       auto t2 = std::chrono::high_resolution_clock::now(); // 【新增】结束计时
+      |       ^~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp: In member function ‘void SDFMap::raycastProcess()’:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:650:10: warning: variable ‘max_x’ set but not used [-Wunused-but-set-variable]
+  650 |   double max_x, max_y, max_z, min_x, min_y, min_z;
+      |          ^~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:650:17: warning: variable ‘max_y’ set but not used [-Wunused-but-set-variable]
+  650 |   double max_x, max_y, max_z, min_x, min_y, min_z;
+      |                 ^~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:650:24: warning: variable ‘max_z’ set but not used [-Wunused-but-set-variable]
+  650 |   double max_x, max_y, max_z, min_x, min_y, min_z;
+      |                        ^~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:650:31: warning: variable ‘min_x’ set but not used [-Wunused-but-set-variable]
+  650 |   double max_x, max_y, max_z, min_x, min_y, min_z;
+      |                               ^~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:650:38: warning: variable ‘min_y’ set but not used [-Wunused-but-set-variable]
+  650 |   double max_x, max_y, max_z, min_x, min_y, min_z;
+      |                                      ^~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:650:45: warning: variable ‘min_z’ set but not used [-Wunused-but-set-variable]
+  650 |   double max_x, max_y, max_z, min_x, min_y, min_z;
+      |                                             ^~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp: In member function ‘void SDFMap::checkDist()’:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:857:16: warning: unused variable ‘dist’ [-Wunused-variable]
+  857 |         double dist = getDistWithGradTrilinear(pos, grad);
+      |                ^~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_manage/src/planning_thread.cpp: In function ‘bool getStateFromTrajectory(const std::vector<ego_planner::PathPoint>&, double, Eigen::Vector3d&, Eigen::Vector3d&, Eigen::Vector3d&)’:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_manage/src/planning_thread.cpp:318:13: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<ego_planner::PathPoint>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  318 |     if (idx >= trajectory.size() - 1) idx = trajectory.size() - 2;
+      |         ~~~~^~~~~~~~~~~~~~~~~~~~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/bspline_optimizer.cpp: In member function ‘std::vector<std::vector<Eigen::Matrix<double, 3, 1> > > ego_planner::BsplineOptimizer::initControlPoints(Eigen::MatrixXd&, bool)’:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/bspline_optimizer.cpp:61:16: warning: ‘out_id’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+   61 |     int in_id, out_id;
+      |                ^~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/bspline_optimizer.cpp:61:9: warning: ‘in_id’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+   61 |     int in_id, out_id;
+      |         ^~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp: In member function ‘void ego_planner::UniformBspline::getMeanAndMaxVel(double&, double&)’:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:336:27: warning: ‘tmp’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+  336 |     for (double t = tm; t <= tmp; t += 0.01)
+      |                         ~~^~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:336:27: warning: ‘tm’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp: In member function ‘void ego_planner::UniformBspline::getMeanAndMaxAcc(double&, double&)’:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:362:27: warning: ‘tmp’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+  362 |     for (double t = tm; t <= tmp; t += 0.01)
+      |                         ~~^~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:362:27: warning: ‘tm’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp: In member function ‘void statemachine::StateMachine::updateState()’:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:127:9: warning: this ‘if’ clause does not guard... [-Wmisleading-indentation]
+  127 |         if(getInput() == 0)
+      |         ^~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:129:13: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+  129 |             controller_activation_.data = true;
+      |             ^~~~~~~~~~~~~~~~~~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp: In member function ‘void statemachine::StateMachine::getKeyboardInput()’:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:909:9: warning: unused variable ‘input’ [-Wunused-variable]
+  909 |     int input;
+      |         ^~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_manage/src/real_time_planner.cpp: In member function ‘bool ego_planner::RealTimePlanner::performReplanning(const Vector3d&, const Vector3d&, const Vector3d&)’:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_manage/src/real_time_planner.cpp:139:10: warning: variable ‘total_start’ set but not used [-Wunused-but-set-variable]
+  139 |     auto total_start = std::chrono::high_resolution_clock::now();
+      |          ^~~~~~~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_manage/src/control_thread.cpp: In function ‘void ControlLoop(std::shared_ptr<IOAdapter>, std::shared_ptr<SharedContext>, Eigen::Vector3d)’:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_manage/src/control_thread.cpp:263:26: warning: variable ‘has_new_traj’ set but not used [-Wunused-but-set-variable]
+  263 |                     bool has_new_traj = false;
+      |                          ^~~~~~~~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_manage/src/real_time_planner.cpp: In member function ‘void ego_planner::RealTimePlanner::exportDataForPython(const std::vector<ego_planner::PathPoint>&, const std::vector<ego_planner::PathPoint>&, const std::vector<ego_planner::Object3d>&)’:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_manage/src/real_time_planner.cpp:639:11: warning: ignoring return value of ‘int system(const char*)’, declared with attribute warn_unused_result [-Wunused-result]
+  639 |     system(command.c_str());
+      |     ~~~~~~^~~~~~~~~~~~~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_manage/src/real_time_planner.cpp:649:11: warning: ignoring return value of ‘int system(const char*)’, declared with attribute warn_unused_result [-Wunused-result]
+  649 |     system(command.c_str());
+      |     ~~~~~~^~~~~~~~~~~~~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/bspline_optimizer.cpp: In member function ‘std::vector<std::vector<Eigen::Matrix<double, 3, 1> > > ego_planner::BsplineOptimizer::initControlPoints(Eigen::MatrixXd&, bool)’:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/bspline_optimizer.cpp:61:16: warning: ‘out_id’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+   61 |     int in_id, out_id;
+      |                ^~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/bspline_optimizer.cpp:61:9: warning: ‘in_id’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+   61 |     int in_id, out_id;
+      |         ^~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp: In member function ‘void ego_planner::UniformBspline::getMeanAndMaxVel(double&, double&)’:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:336:27: warning: ‘tmp’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+  336 |     for (double t = tm; t <= tmp; t += 0.01)
+      |                         ~~^~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:336:27: warning: ‘tm’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp: In member function ‘void ego_planner::UniformBspline::getMeanAndMaxAcc(double&, double&)’:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:362:27: warning: ‘tmp’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+  362 |     for (double t = tm; t <= tmp; t += 0.01)
+      |                         ~~^~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:362:27: warning: ‘tm’ may be used uninitialized in this function [-Wmaybe-uninitialized]

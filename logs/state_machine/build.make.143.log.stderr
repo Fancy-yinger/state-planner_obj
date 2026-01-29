@@ -1,0 +1,16 @@
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp: In member function ‘void statemachine::ObjPlannerWrapper::updateObstacles(const std::vector<geometry_msgs::Vector3_<std::allocator<void> > >&, const Vector3d&)’:
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:428:10: warning: variable ‘map_reset’ set but not used [-Wunused-but-set-variable]
+  428 |     bool map_reset = false;
+      |          ^~~~~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp: In member function ‘void statemachine::ObjPlannerWrapper::updateObstacles(const std::vector<statemachine::ObjPlannerWrapper::BoxObstacle>&, const std::vector<statemachine::ObjPlannerWrapper::SphereObstacle>&, const Vector3d&)’:
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:517:10: warning: variable ‘map_reset’ set but not used [-Wunused-but-set-variable]
+  517 |     bool map_reset = false;
+      |          ^~~~~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp: In member function ‘bool statemachine::ObjPlannerWrapper::getSetpointAtTime(double, controller_msgs::FlatTarget&)’:
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:1240:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<obj_planner::PathPoint>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+ 1240 |     for (int i = 0; i < trajectory_points_.size() - 1; ++i)
+      |                     ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp: In member function ‘bool statemachine::ObjPlannerWrapper::getLocalTargetFromPath(double, Eigen::Vector3d&, Eigen::Vector3d&)’:
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:1410:44: warning: comparison of integer expressions of different signedness: ‘size_t’ {aka ‘long unsigned int’} and ‘int’ [-Wsign-compare]
+ 1410 |       const Eigen::Vector3d& wp_start = (i == closest_seg) ? current_point : global_waypoints_[i];
+      |                                          ~~^~~~~~~~~~~~~~

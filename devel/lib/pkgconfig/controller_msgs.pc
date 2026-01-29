@@ -1,0 +1,8 @@
+prefix=/home/yy/UAV/state-planner_ws/state-planner_obj6.1/devel
+
+Name: controller_msgs
+Description: Description of controller_msgs
+Version: 0.0.1
+Cflags: -I/home/yy/UAV/state-planner_ws/state-planner_obj6.1/devel/include -I/home/yy/UAV/state-planner_ws/state-planner_obj6.1/src/mavros_controllers/controller_msgs/include
+Libs: -L${prefix}/lib 
+Requires: geometry_msgs sensor_msgs message_runtime std_msgs

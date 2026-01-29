@@ -1,0 +1,1 @@
+/usr/bin/c++ -fPIC -shared -Wl,-soname,libgtest_main.so -o ../lib/libgtest_main.so CMakeFiles/gtest_main.dir/src/gtest_main.cc.o  -Wl,-rpath,/home/yy/UAV/state-planner_ws/state-planner_obj6.1/build/controller_msgs/gtest/lib ../lib/libgtest.so -lpthread 

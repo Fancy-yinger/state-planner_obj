@@ -1,0 +1,8 @@
+In file included from /home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/path_searching/src/dyn_a_star.cpp:1:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/path_searching/include/path_searching/dyn_a_star.h:7:10: fatal error: Eigen/Dense: No such file or directory
+    7 | #include <Eigen/Dense>
+      |          ^~~~~~~~~~~~~
+compilation terminated.
+make[2]: *** [CMakeFiles/path_searching.dir/build.make:76: CMakeFiles/path_searching.dir/src/dyn_a_star.cpp.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:83: CMakeFiles/path_searching.dir/all] Error 2
+make: *** [Makefile:91: all] Error 2

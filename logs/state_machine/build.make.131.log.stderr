@@ -1,0 +1,64 @@
+In file included from /home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:16:
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/include/state_machine/objplanner_wrapper.h:193:5: error: ‘visualization_msgs’ does not name a type
+  193 |     visualization_msgs::Marker history_marker_;
+      |     ^~~~~~~~~~~~~~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp: In constructor ‘statemachine::ObjPlannerWrapper::ObjPlannerWrapper()’:
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:36:7: error: class ‘statemachine::ObjPlannerWrapper’ does not have any field named ‘trajectory_start_time_’
+   36 |       trajectory_start_time_(ros::Time(0)),  // 【新增】初始化轨迹开始时间
+      |       ^~~~~~~~~~~~~~~~~~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp: In member function ‘bool statemachine::ObjPlannerWrapper::init(double, double, double, double, double, double, double)’:
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:131:5: error: ‘history_marker_’ was not declared in this scope
+  131 |     history_marker_.header.frame_id = "world";
+      |     ^~~~~~~~~~~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp: In member function ‘void statemachine::ObjPlannerWrapper::updateDroneState(const PoseStamped&, const TwistStamped&)’:
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:385:9: error: ‘history_marker_’ was not declared in this scope
+  385 |         history_marker_.points.push_back(pt);
+      |         ^~~~~~~~~~~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp: In member function ‘void statemachine::StateMachine::updateState()’:
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp:160:9: warning: this ‘if’ clause does not guard... [-Wmisleading-indentation]
+  160 |         if(getInput() == 0)
+      |         ^~
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp:162:13: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+  162 |             controller_activation_.data = true;
+      |             ^~~~~~~~~~~~~~~~~~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp: In member function ‘bool statemachine::ObjPlannerWrapper::planTrajectory()’:
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:623:10: error: ‘trajectory_start_time_’ was not declared in this scope
+  623 |     if (!trajectory_start_time_.isZero()) {
+      |          ^~~~~~~~~~~~~~~~~~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp: In member function ‘void statemachine::StateMachine::getKeyboardInput()’:
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp:845:9: warning: unused variable ‘input’ [-Wunused-variable]
+  845 |     int input;
+      |         ^~~~~
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:880:7: error: ‘trajectory_start_time_’ was not declared in this scope
+  880 |       trajectory_start_time_ = ros::Time::now();
+      |       ^~~~~~~~~~~~~~~~~~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp: In member function ‘void statemachine::ObjPlannerWrapper::publishTrajectoryVisualization()’:
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:1066:10: error: ‘trajectory_history_’ was not declared in this scope; did you mean ‘trajectory_vis_pub_’?
+ 1066 |     if (!trajectory_history_.empty())
+      |          ^~~~~~~~~~~~~~~~~~~
+      |          trajectory_vis_pub_
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:1099:10: error: ‘trajectory_start_time_’ was not declared in this scope
+ 1099 |     if (!trajectory_start_time_.isZero())
+      |          ^~~~~~~~~~~~~~~~~~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp: In member function ‘void statemachine::ObjPlannerWrapper::addTrajectoryToHistory(const Point&)’:
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:1189:5: error: ‘trajectory_history_’ was not declared in this scope; did you mean ‘trajectory_vis_pub_’?
+ 1189 |     trajectory_history_.push_back(point);
+      |     ^~~~~~~~~~~~~~~~~~~
+      |     trajectory_vis_pub_
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp: In member function ‘void statemachine::ObjPlannerWrapper::clearTrajectoryHistory()’:
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:1201:5: error: ‘trajectory_history_’ was not declared in this scope; did you mean ‘trajectory_vis_pub_’?
+ 1201 |     trajectory_history_.clear();
+      |     ^~~~~~~~~~~~~~~~~~~
+      |     trajectory_vis_pub_
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp: In member function ‘bool statemachine::ObjPlannerWrapper::getSetpointAtTime(double, controller_msgs::FlatTarget&)’:
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:1285:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<obj_planner::PathPoint>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+ 1285 |     for (int i = 0; i < trajectory_points_.size() - 1; ++i)
+      |                     ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp: In member function ‘bool statemachine::ObjPlannerWrapper::getLocalTargetFromPath(double, Eigen::Vector3d&, Eigen::Vector3d&)’:
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:1455:44: warning: comparison of integer expressions of different signedness: ‘size_t’ {aka ‘long unsigned int’} and ‘int’ [-Wsign-compare]
+ 1455 |       const Eigen::Vector3d& wp_start = (i == closest_seg) ? current_point : global_waypoints_[i];
+      |                                          ~~^~~~~~~~~~~~~~
+make[2]: *** [CMakeFiles/state_machine.dir/build.make:90：CMakeFiles/state_machine.dir/src/objplanner_wrapper.cpp.o] 错误 1
+make[2]: *** 正在等待未完成的任务....
+make[1]: *** [CMakeFiles/Makefile2:2702：CMakeFiles/state_machine.dir/all] 错误 2
+make: *** [Makefile:146：all] 错误 2

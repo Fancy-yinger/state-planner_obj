@@ -1,0 +1,15 @@
+#!/usr/bin/env sh
+# generated from catkin/python/catkin/environment_cache.py
+
+# based on a snapshot of the environment before and after calling the setup script
+# it emulates the modifications of the setup script without recurring computations
+
+# new environment variables
+
+# modified environment variables
+export CMAKE_PREFIX_PATH='/home/yy/UAV/state-planner_ws/state-planner_obj6.1/devel:/opt/ros/noetic:/home/yy/adsfi_test/mdc_tool/MDC_SCFI/cmake'
+export PATH='/home/yy/.nvm/versions/node/v24.11.1/bin:/home/yy/adsfi_test/mdc_tool/MDC_SCFI/bin:/usr/local/mdc_sdk_llvm/dp_gea/mdc_cross_compiler/bin:/opt/ros/noetic/bin:/home/yy/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'
+export PKG_CONFIG_PATH='/opt/ros/noetic/lib/pkgconfig:/opt/ros/noetic/lib/x86_64-linux-gnu/pkgconfig:/home/yy/thirdparty/MAVSDK/build/install/lib/pkgconfig'
+export PWD='/home/yy/UAV/state-planner_ws/state-planner_obj6.1/build/controller_msgs'
+export ROSLISP_PACKAGE_DIRECTORIES='/home/yy/UAV/state-planner_ws/state-planner_obj6.1/devel/share/common-lisp'
+export ROS_PACKAGE_PATH='/home/yy/UAV/state-planner_ws/state-planner_obj6.1/src/catkin_simple:/home/yy/UAV/state-planner_ws/state-planner_obj6.1/src/mavros_controllers/controller_msgs:/home/yy/UAV/state-planner_ws/state-planner_obj6.1/src/eigen_catkin:/home/yy/UAV/state-planner_ws/state-planner_obj6.1/src/mavros_controllers/geometric_controller:/home/yy/UAV/state-planner_ws/state-planner_obj6.1/src/glog_catkin:/home/yy/UAV/state-planner_ws/state-planner_obj6.1/src/eigen_checks:/home/yy/UAV/state-planner_ws/state-planner_obj6.1/src/mav_comm/mav_comm:/home/yy/UAV/state-planner_ws/state-planner_obj6.1/src/mav_comm/mav_msgs:/home/yy/UAV/state-planner_ws/state-planner_obj6.1/src/mav_comm/mav_planning_msgs:/home/yy/UAV/state-planner_ws/state-planner_obj6.1/src/mav_comm/mav_state_machine_msgs:/home/yy/UAV/state-planner_ws/state-planner_obj6.1/src/mav_comm/mav_system_msgs:/home/yy/UAV/state-planner_ws/state-planner_obj6.1/src/mav_trajectory_generation/mav_visualization:/home/yy/UAV/state-planner_ws/state-planner_obj6.1/src/mavros_controllers/mavros_controllers:/home/yy/UAV/state-planner_ws/state-planner_obj6.1/src/nlopt:/home/yy/UAV/state-planner_ws/state-planner_obj6.1/src/mav_trajectory_generation/mav_trajectory_generation:/home/yy/UAV/state-planner_ws/state-planner_obj6.1/src/mav_trajectory_generation/mav_trajectory_generation_ros:/home/yy/UAV/state-planner_ws/state-planner_obj6.1/src/mav_trajectory_generation/mav_trajectory_generation_example:/home/yy/UAV/state-planner_ws/state-planner_obj6.1/src/sloth-core/obj_planner/path_searching:/home/yy/UAV/state-planner_ws/state-planner_obj6.1/src/sloth-core/obj_planner/bspline_opt:/home/yy/UAV/state-planner_ws/state-planner_obj6.1/src/sloth-core/planner:/home/yy/UAV/state-planner_ws/state-planner_obj6.1/src/sloth-core/state_machine:/home/yy/UAV/state-planner_ws/state-planner_obj6.1/src/mavros_controllers/trajectory_publisher:/opt/ros/noetic/share'

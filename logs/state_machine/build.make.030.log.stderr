@@ -1,0 +1,33 @@
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_manage/src/planner_interface.cpp:1:10: fatal error: planner_interface.h: No such file or directory
+    1 | #include "planner_interface.h"
+      |          ^~~~~~~~~~~~~~~~~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_manage/src/planning_thread.cpp:1:10: fatal error: planning_thread.h: No such file or directory
+    1 | #include "planning_thread.h"
+      |          ^~~~~~~~~~~~~~~~~~~
+compilation terminated.
+compilation terminated.
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_manage/src/control_thread.cpp:1:10: fatal error: control_thread.h: No such file or directory
+    1 | #include "control_thread.h"
+      |          ^~~~~~~~~~~~~~~~~~
+compilation terminated.
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_manage/src/robot_simulator.cpp:1:10: fatal error: robot_simulator.h: No such file or directory
+    1 | #include "robot_simulator.h"
+      |          ^~~~~~~~~~~~~~~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_manage/src/real_time_planner.cpp:1:10: fatal error: real_time_planner.h: No such file or directory
+    1 | #include "real_time_planner.h"
+      |          ^~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+compilation terminated.
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_manage/src/utils.cpp:1:10: fatal error: utils.h: No such file or directory
+    1 | #include "utils.h"
+      |          ^~~~~~~~~
+compilation terminated.
+make[2]: *** [CMakeFiles/state_machine.dir/build.make:118: CMakeFiles/state_machine.dir/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_manage/src/planner_interface.cpp.o] Error 1
+make[2]: *** Waiting for unfinished jobs....
+make[2]: *** [CMakeFiles/state_machine.dir/build.make:132: CMakeFiles/state_machine.dir/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_manage/src/planning_thread.cpp.o] Error 1
+make[2]: *** [CMakeFiles/state_machine.dir/build.make:146: CMakeFiles/state_machine.dir/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_manage/src/control_thread.cpp.o] Error 1
+make[2]: *** [CMakeFiles/state_machine.dir/build.make:160: CMakeFiles/state_machine.dir/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_manage/src/real_time_planner.cpp.o] Error 1
+make[2]: *** [CMakeFiles/state_machine.dir/build.make:174: CMakeFiles/state_machine.dir/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_manage/src/robot_simulator.cpp.o] Error 1
+make[2]: *** [CMakeFiles/state_machine.dir/build.make:188: CMakeFiles/state_machine.dir/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_manage/src/utils.cpp.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:2704: CMakeFiles/state_machine.dir/all] Error 2
+make: *** [Makefile:146: all] Error 2

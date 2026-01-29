@@ -1,0 +1,17 @@
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj5.1/src/sloth-core/obj_planner/bspline_opt/src/bspline_optimizer.cpp:[m[K In member function ‘[01m[Kstd::vector<std::vector<Eigen::Matrix<double, 3, 1> > > obj_planner::BsplineOptimizer::initControlPoints(Eigen::MatrixXd&, bool)[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj5.1/src/sloth-core/obj_planner/bspline_opt/src/bspline_optimizer.cpp:69:16:[m[K [01;35m[Kwarning: [m[K‘[01m[Kout_id[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]
+   69 |     int in_id, [01;35m[Kout_id[m[K;
+      |                [01;35m[K^~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj5.1/src/sloth-core/obj_planner/bspline_opt/src/bspline_optimizer.cpp:69:9:[m[K [01;35m[Kwarning: [m[K‘[01m[Kin_id[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]
+   69 |     int [01;35m[Kin_id[m[K, out_id;
+      |         [01;35m[K^~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj5.1/src/sloth-core/obj_planner/bspline_opt/src/uniform_bspline.cpp:[m[K In member function ‘[01m[Kvoid obj_planner::UniformBspline::getMeanAndMaxVel(double&, double&)[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj5.1/src/sloth-core/obj_planner/bspline_opt/src/uniform_bspline.cpp:342:27:[m[K [01;35m[Kwarning: [m[K‘[01m[Ktmp[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]
+  342 |     for (double t = tm; [01;35m[Kt <= tmp[m[K; t += 0.01)
+      |                         [01;35m[K~~^~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj5.1/src/sloth-core/obj_planner/bspline_opt/src/uniform_bspline.cpp:342:27:[m[K [01;35m[Kwarning: [m[K‘[01m[Ktm[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj5.1/src/sloth-core/obj_planner/bspline_opt/src/uniform_bspline.cpp:[m[K In member function ‘[01m[Kvoid obj_planner::UniformBspline::getMeanAndMaxAcc(double&, double&)[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj5.1/src/sloth-core/obj_planner/bspline_opt/src/uniform_bspline.cpp:368:27:[m[K [01;35m[Kwarning: [m[K‘[01m[Ktmp[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]
+  368 |     for (double t = tm; [01;35m[Kt <= tmp[m[K; t += 0.01)
+      |                         [01;35m[K~~^~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj5.1/src/sloth-core/obj_planner/bspline_opt/src/uniform_bspline.cpp:368:27:[m[K [01;35m[Kwarning: [m[K‘[01m[Ktm[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]

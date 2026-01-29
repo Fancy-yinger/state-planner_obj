@@ -1,0 +1,18 @@
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.0/src/sloth-core/state_machine/src/egoplanner_wrapper.cpp:[m[K In member function ‘[01m[Kbool statemachine::EgoPlannerWrapper::getSetpointAtTime(double, controller_msgs::FlatTarget&)[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.0/src/sloth-core/state_machine/src/egoplanner_wrapper.cpp:501:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<ego_planner::PathPoint>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  501 |     for (int i = 0; [01;35m[Ki < trajectory_points_.size() - 1[m[K; ++i)
+      |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.0/src/sloth-core/state_machine/src/egoplanner_wrapper.cpp:537:12:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kyaw[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+  537 |     double [01;35m[Kyaw[m[K = p0.yaw;
+      |            [01;35m[K^~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.0/src/sloth-core/state_machine/src/state_machine.cpp:[m[K In member function ‘[01m[Kvoid statemachine::StateMachine::updateState()[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.0/src/sloth-core/state_machine/src/state_machine.cpp:127:9:[m[K [01;35m[Kwarning: [m[Kthis ‘[01m[Kif[m[K’ clause does not guard... [[01;35m[K-Wmisleading-indentation[m[K]
+  127 |         [01;35m[Kif[m[K(getInput() == 0)
+      |         [01;35m[K^~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.0/src/sloth-core/state_machine/src/state_machine.cpp:129:13:[m[K [01;36m[Knote: [m[K...this statement, but the latter is misleadingly indented as if it were guarded by the ‘[01m[Kif[m[K’
+  129 |             [01;36m[Kcontroller_activation_[m[K.data = true;
+      |             [01;36m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.0/src/sloth-core/state_machine/src/state_machine.cpp:[m[K In member function ‘[01m[Kvoid statemachine::StateMachine::getKeyboardInput()[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.0/src/sloth-core/state_machine/src/state_machine.cpp:917:9:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kinput[m[K’ [[01;35m[K-Wunused-variable[m[K]
+  917 |     int [01;35m[Kinput[m[K;
+      |         [01;35m[K^~~~~[m[K

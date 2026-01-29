@@ -1,0 +1,16 @@
+/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/egoplanner_wrapper.cpp: In member function ‘void statemachine::EgoPlannerWrapper::updateObstacles(const std::vector<geometry_msgs::Vector3_<std::allocator<void> > >&, const Vector3d&)’:
+/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/egoplanner_wrapper.cpp:204:10: warning: variable ‘map_reset’ set but not used [-Wunused-but-set-variable]
+  204 |     bool map_reset = false;
+      |          ^~~~~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/egoplanner_wrapper.cpp: In member function ‘void statemachine::EgoPlannerWrapper::updateObstacles(const std::vector<statemachine::EgoPlannerWrapper::BoxObstacle>&, const std::vector<statemachine::EgoPlannerWrapper::SphereObstacle>&, const Vector3d&)’:
+/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/egoplanner_wrapper.cpp:293:10: warning: variable ‘map_reset’ set but not used [-Wunused-but-set-variable]
+  293 |     bool map_reset = false;
+      |          ^~~~~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/egoplanner_wrapper.cpp: In member function ‘bool statemachine::EgoPlannerWrapper::getSetpointAtTime(double, controller_msgs::FlatTarget&)’:
+/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/egoplanner_wrapper.cpp:841:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<ego_planner::PathPoint>::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  841 |     for (int i = 0; i < trajectory_points_.size() - 1; ++i)
+      |                     ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/egoplanner_wrapper.cpp: In member function ‘bool statemachine::EgoPlannerWrapper::getLocalTargetFromPath(double, Eigen::Vector3d&, Eigen::Vector3d&)’:
+/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/egoplanner_wrapper.cpp:1009:44: warning: comparison of integer expressions of different signedness: ‘size_t’ {aka ‘long unsigned int’} and ‘int’ [-Wsign-compare]
+ 1009 |       const Eigen::Vector3d& wp_start = (i == closest_seg) ? current_point : global_waypoints_[i];
+      |                                          ~~^~~~~~~~~~~~~~

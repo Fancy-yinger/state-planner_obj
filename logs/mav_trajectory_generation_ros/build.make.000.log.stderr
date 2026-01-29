@@ -1,0 +1,57 @@
+In file included from /opt/ros/noetic/include/ros/ros.h:40,
+                 from /home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/mav_trajectory_generation/mav_trajectory_generation_ros/src/time_evaluation_node.cpp:1:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/mav_trajectory_generation/mav_trajectory_generation_ros/src/time_evaluation_node.cpp: In member function ‘bool mav_trajectory_generation::TimeEvaluationNode::computeMinMaxMagnitudeAllSegments(const Vector&, int, const std::vector<int>&, std::vector<mav_trajectory_generation::Extremum>*) const’:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/mav_trajectory_generation/mav_trajectory_generation_ros/src/time_evaluation_node.cpp:727:16: warning: format ‘%d’ expects argument of type ‘int’, but argument 8 has type ‘size_t’ {aka ‘long unsigned int’} [-Wformat=]
+  727 |       ROS_WARN("Failed to get candidates for segment: %d", segment_idx);
+      |                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~  ~~~~~~~~~~~
+      |                                                            |
+      |                                                            size_t {aka long unsigned int}
+/opt/ros/noetic/include/ros/console.h:351:165: note: in definition of macro ‘ROSCONSOLE_PRINT_AT_LOCATION_WITH_FILTER’
+  351 |     ::ros::console::print(filter, __rosconsole_define_location__loc.logger_, __rosconsole_define_location__loc.level_, __FILE__, __LINE__, __ROSCONSOLE_FUNCTION__, __VA_ARGS__)
+      |                                                                                                                                                                     ^~~~~~~~~~~
+/opt/ros/noetic/include/ros/console.h:390:7: note: in expansion of macro ‘ROSCONSOLE_PRINT_AT_LOCATION’
+  390 |       ROSCONSOLE_PRINT_AT_LOCATION(__VA_ARGS__); \
+      |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/ros/noetic/include/ros/console.h:575:35: note: in expansion of macro ‘ROS_LOG_COND’
+  575 | #define ROS_LOG(level, name, ...) ROS_LOG_COND(true, level, name, __VA_ARGS__)
+      |                                   ^~~~~~~~~~~~
+/opt/ros/noetic/include/rosconsole/macros_generated.h:162:23: note: in expansion of macro ‘ROS_LOG’
+  162 | #define ROS_WARN(...) ROS_LOG(::ros::console::levels::Warn, ROSCONSOLE_DEFAULT_NAME, __VA_ARGS__)
+      |                       ^~~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/mav_trajectory_generation/mav_trajectory_generation_ros/src/time_evaluation_node.cpp:727:7: note: in expansion of macro ‘ROS_WARN’
+  727 |       ROS_WARN("Failed to get candidates for segment: %d", segment_idx);
+      |       ^~~~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/mav_trajectory_generation/mav_trajectory_generation_ros/src/time_evaluation_node.cpp:727:56: note: format string is defined here
+  727 |       ROS_WARN("Failed to get candidates for segment: %d", segment_idx);
+      |                                                       ~^
+      |                                                        |
+      |                                                        int
+      |                                                       %ld
+In file included from /opt/ros/noetic/include/ros/ros.h:40,
+                 from /home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/mav_trajectory_generation/mav_trajectory_generation_ros/src/time_evaluation_node.cpp:1:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/mav_trajectory_generation/mav_trajectory_generation_ros/src/time_evaluation_node.cpp:735:16: warning: format ‘%d’ expects argument of type ‘int’, but argument 8 has type ‘size_t’ {aka ‘long unsigned int’} [-Wformat=]
+  735 |       ROS_WARN("Failed select min/max for segment: %d", segment_idx);
+      |                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~  ~~~~~~~~~~~
+      |                                                         |
+      |                                                         size_t {aka long unsigned int}
+/opt/ros/noetic/include/ros/console.h:351:165: note: in definition of macro ‘ROSCONSOLE_PRINT_AT_LOCATION_WITH_FILTER’
+  351 |     ::ros::console::print(filter, __rosconsole_define_location__loc.logger_, __rosconsole_define_location__loc.level_, __FILE__, __LINE__, __ROSCONSOLE_FUNCTION__, __VA_ARGS__)
+      |                                                                                                                                                                     ^~~~~~~~~~~
+/opt/ros/noetic/include/ros/console.h:390:7: note: in expansion of macro ‘ROSCONSOLE_PRINT_AT_LOCATION’
+  390 |       ROSCONSOLE_PRINT_AT_LOCATION(__VA_ARGS__); \
+      |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/opt/ros/noetic/include/ros/console.h:575:35: note: in expansion of macro ‘ROS_LOG_COND’
+  575 | #define ROS_LOG(level, name, ...) ROS_LOG_COND(true, level, name, __VA_ARGS__)
+      |                                   ^~~~~~~~~~~~
+/opt/ros/noetic/include/rosconsole/macros_generated.h:162:23: note: in expansion of macro ‘ROS_LOG’
+  162 | #define ROS_WARN(...) ROS_LOG(::ros::console::levels::Warn, ROSCONSOLE_DEFAULT_NAME, __VA_ARGS__)
+      |                       ^~~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/mav_trajectory_generation/mav_trajectory_generation_ros/src/time_evaluation_node.cpp:735:7: note: in expansion of macro ‘ROS_WARN’
+  735 |       ROS_WARN("Failed select min/max for segment: %d", segment_idx);
+      |       ^~~~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/mav_trajectory_generation/mav_trajectory_generation_ros/src/time_evaluation_node.cpp:735:53: note: format string is defined here
+  735 |       ROS_WARN("Failed select min/max for segment: %d", segment_idx);
+      |                                                    ~^
+      |                                                     |
+      |                                                     int
+      |                                                    %ld

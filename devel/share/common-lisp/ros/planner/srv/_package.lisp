@@ -1,0 +1,10 @@
+(cl:defpackage planner-srv
+  (:use )
+  (:export
+   "GETTRAJECTORY"
+   "<GETTRAJECTORY-REQUEST>"
+   "GETTRAJECTORY-REQUEST"
+   "<GETTRAJECTORY-RESPONSE>"
+   "GETTRAJECTORY-RESPONSE"
+  ))
+

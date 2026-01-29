@@ -1,0 +1,80 @@
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/egoplanner_wrapper.cpp: In member function ‘std::vector<controller_msgs::FlatTarget_<std::allocator<void> > > statemachine::EgoPlannerWrapper::getControllerTrajectory() const’:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/egoplanner_wrapper.cpp:359:21: error: ‘controller_msgs::FlatTarget’ {aka ‘struct controller_msgs::FlatTarget_<std::allocator<void> >’} has no member named ‘yaw’
+  359 |         flat_target.yaw = atan2(pt.vy, pt.vx);
+      |                     ^~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/egoplanner_wrapper.cpp:363:21: error: ‘controller_msgs::FlatTarget’ {aka ‘struct controller_msgs::FlatTarget_<std::allocator<void> >’} has no member named ‘yaw’
+  363 |         flat_target.yaw = pt.yaw;
+      |                     ^~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/egoplanner_wrapper.cpp:366:19: error: ‘controller_msgs::FlatTarget’ {aka ‘struct controller_msgs::FlatTarget_<std::allocator<void> >’} has no member named ‘yaw_dot’
+  366 |       flat_target.yaw_dot = pt.yaw_rate;  // Yaw rate
+      |                   ^~~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp: In member function ‘void statemachine::StateMachine::updateState()’:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:438:36: error: qualified-id in declaration before ‘(’ token
+  438 |   void StateMachine::publishCommand()
+      |                                    ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:527:38: error: qualified-id in declaration before ‘(’ token
+  527 |   void StateMachine::sendNextWaypoint(int index)
+      |                                      ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:543:35: error: qualified-id in declaration before ‘(’ token
+  543 |   void StateMachine::readWaypoints()
+      |                                   ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:594:35: error: qualified-id in declaration before ‘(’ token
+  594 |   bool StateMachine::wpConvergence(geometry_msgs::PoseStamped pose1, geometry_msgs::PoseStamped pose2)
+      |                                   ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:615:31: error: qualified-id in declaration before ‘(’ token
+  615 |   bool StateMachine::wpStopped()
+      |                               ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:640:37: error: qualified-id in declaration before ‘(’ token
+  640 |   double StateMachine::timeToContact(geometry_msgs::PoseStamped pose1, geometry_msgs::PoseStamped pose2)
+      |                                     ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:678:35: error: qualified-id in declaration before ‘(’ token
+  678 |   void StateMachine::initializeFCU()
+      |                                   ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:728:42: error: qualified-id in declaration before ‘(’ token
+  728 |   void StateMachine::initializePublishers()
+      |                                          ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:746:43: error: qualified-id in declaration before ‘(’ token
+  746 |   void StateMachine::initializeSubscribers()
+      |                                           ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:765:40: error: qualified-id in declaration before ‘(’ token
+  765 |   void StateMachine::initializeServices()
+      |                                        ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:784:42: error: qualified-id in declaration before ‘(’ token
+  784 |   void StateMachine::initializeParameters()
+      |                                          ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:881:29: error: qualified-id in declaration before ‘(’ token
+  881 |   int StateMachine::getInput()
+      |                             ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:890:42: error: qualified-id in declaration before ‘(’ token
+  890 |   void StateMachine::requestKeyboardInput()
+      |                                          ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:899:30: error: qualified-id in declaration before ‘(’ token
+  899 |   void StateMachine::setInput(int input)
+      |                              ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:906:38: error: qualified-id in declaration before ‘(’ token
+  906 |   void StateMachine::getKeyboardInput()
+      |                                      ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:916:38: error: qualified-id in declaration before ‘(’ token
+  916 |   void StateMachine::goalPoseCallback(const geometry_msgs::PoseStamped::ConstPtr &msg)
+      |                                      ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:930:42: error: qualified-id in declaration before ‘(’ token
+  930 |   void StateMachine::initializeEgoPlanner()
+      |                                          ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:967:43: error: qualified-id in declaration before ‘(’ token
+  967 |   void StateMachine::updateEgoPlannerState()
+      |                                           ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:1083:49: error: qualified-id in declaration before ‘(’ token
+ 1083 |   void StateMachine::publishEgoPlannerTrajectory()
+      |                                                 ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp: At global scope:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:1112:1: error: expected ‘}’ at end of input
+ 1112 | } // namespace statemachine
+      | ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:50:1: note: to match this ‘{’
+   50 | {
+      | ^
+make[2]: *** [CMakeFiles/state_machine.dir/build.make:90: CMakeFiles/state_machine.dir/src/egoplanner_wrapper.cpp.o] Error 1
+make[2]: *** Waiting for unfinished jobs....
+make[2]: *** [CMakeFiles/state_machine.dir/build.make:76: CMakeFiles/state_machine.dir/src/state_machine.cpp.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:2647: CMakeFiles/state_machine.dir/all] Error 2
+make: *** [Makefile:146: all] Error 2

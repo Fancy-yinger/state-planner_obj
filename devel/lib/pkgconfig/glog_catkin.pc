@@ -1,0 +1,8 @@
+prefix=/home/yy/UAV/state-planner_ws/state-planner_obj6.1/devel
+
+Name: glog_catkin
+Description: Description of glog_catkin
+Version: 0.3.5
+Cflags: -I/usr/local/include
+Libs: -L${prefix}/lib /usr/local/lib/libglog.so
+Requires: 

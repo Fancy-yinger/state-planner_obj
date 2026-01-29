@@ -1,0 +1,47 @@
+In file included from /home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:1:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/include/bspline_opt/uniform_bspline.h:59:63: error: ‘vector’ does not name a type
+   59 |     static void parameterizeToBspline(const double &ts, const vector<Eigen::Vector3d> &point_set,
+      |                                                               ^~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/include/bspline_opt/uniform_bspline.h:59:69: error: expected ‘,’ or ‘...’ before ‘<’ token
+   59 |     static void parameterizeToBspline(const double &ts, const vector<Eigen::Vector3d> &point_set,
+      |                                                                     ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp: In member function ‘Eigen::VectorXd ego_planner::UniformBspline::evaluateDeBoor(const double&)’:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:76:5: error: ‘vector’ was not declared in this scope
+   76 |     vector<Eigen::VectorXd> d;
+      |     ^~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:2:1: note: ‘std::vector’ is defined in header ‘<vector>’; did you forget to ‘#include <vector>’?
+    1 | #include "bspline_opt/uniform_bspline.h"
+  +++ |+#include <vector>
+    2 | // #include <ros/ros.h>
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:76:27: error: expected primary-expression before ‘>’ token
+   76 |     vector<Eigen::VectorXd> d;
+      |                           ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:76:29: error: ‘d’ was not declared in this scope
+   76 |     vector<Eigen::VectorXd> d;
+      |                             ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp: At global scope:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:211:70: error: ‘vector’ does not name a type
+  211 |   void UniformBspline::parameterizeToBspline(const double &ts, const vector<Eigen::Vector3d> &point_set,
+      |                                                                      ^~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:211:76: error: expected ‘,’ or ‘...’ before ‘<’ token
+  211 |   void UniformBspline::parameterizeToBspline(const double &ts, const vector<Eigen::Vector3d> &point_set,
+      |                                                                            ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp: In static member function ‘static void ego_planner::UniformBspline::parameterizeToBspline(const double&, int)’:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:221:9: error: ‘point_set’ was not declared in this scope
+  221 |     if (point_set.size() <= 3)
+      |         ^~~~~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:227:9: error: ‘start_end_derivative’ was not declared in this scope
+  227 |     if (start_end_derivative.size() != 4)
+      |         ^~~~~~~~~~~~~~~~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:232:13: error: ‘point_set’ was not declared in this scope
+  232 |     int K = point_set.size();
+      |             ^~~~~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:264:19: error: ‘start_end_derivative’ was not declared in this scope
+  264 |       bx(K + i) = start_end_derivative[i](0);
+      |                   ^~~~~~~~~~~~~~~~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:275:5: error: ‘ctrl_pts’ was not declared in this scope
+  275 |     ctrl_pts.resize(3, K + 2);
+      |     ^~~~~~~~
+make[2]: *** [CMakeFiles/bspline_opt.dir/build.make:76: CMakeFiles/bspline_opt.dir/src/uniform_bspline.cpp.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:83: CMakeFiles/bspline_opt.dir/all] Error 2
+make: *** [Makefile:91: all] Error 2

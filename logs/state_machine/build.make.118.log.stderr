@@ -1,0 +1,11 @@
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp: In member function ‘void statemachine::StateMachine::updateState()’:
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp:155:9: warning: this ‘if’ clause does not guard... [-Wmisleading-indentation]
+  155 |         if(getInput() == 0)
+      |         ^~
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp:157:13: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+  157 |             controller_activation_.data = true;
+      |             ^~~~~~~~~~~~~~~~~~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp: In member function ‘void statemachine::StateMachine::getKeyboardInput()’:
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp:840:9: warning: unused variable ‘input’ [-Wunused-variable]
+  840 |     int input;
+      |         ^~~~~

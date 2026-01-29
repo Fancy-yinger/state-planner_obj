@@ -1,0 +1,86 @@
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp: In member function ‘void statemachine::StateMachine::updateState()’:
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp:155:9: warning: this ‘if’ clause does not guard... [-Wmisleading-indentation]
+  155 |         if(getInput() == 0)
+      |         ^~
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp:157:13: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+  157 |             controller_activation_.data = true;
+      |             ^~~~~~~~~~~~~~~~~~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp:347:36: error: qualified-id in declaration before ‘(’ token
+  347 |   void StateMachine::publishCommand()
+      |                                    ^
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp:432:38: error: qualified-id in declaration before ‘(’ token
+  432 |   void StateMachine::sendNextWaypoint(int index)
+      |                                      ^
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp:448:35: error: qualified-id in declaration before ‘(’ token
+  448 |   void StateMachine::readWaypoints()
+      |                                   ^
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp:499:35: error: qualified-id in declaration before ‘(’ token
+  499 |   bool StateMachine::wpConvergence(geometry_msgs::PoseStamped pose1, geometry_msgs::PoseStamped pose2)
+      |                                   ^
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp:520:31: error: qualified-id in declaration before ‘(’ token
+  520 |   bool StateMachine::wpStopped()
+      |                               ^
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp:545:37: error: qualified-id in declaration before ‘(’ token
+  545 |   double StateMachine::timeToContact(geometry_msgs::PoseStamped pose1, geometry_msgs::PoseStamped pose2)
+      |                                     ^
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp:583:35: error: qualified-id in declaration before ‘(’ token
+  583 |   void StateMachine::initializeFCU()
+      |                                   ^
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp:633:42: error: qualified-id in declaration before ‘(’ token
+  633 |   void StateMachine::initializePublishers()
+      |                                          ^
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp:657:43: error: qualified-id in declaration before ‘(’ token
+  657 |   void StateMachine::initializeSubscribers()
+      |                                           ^
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp:679:40: error: qualified-id in declaration before ‘(’ token
+  679 |   void StateMachine::initializeServices()
+      |                                        ^
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp:698:42: error: qualified-id in declaration before ‘(’ token
+  698 |   void StateMachine::initializeParameters()
+      |                                          ^
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp:811:29: error: qualified-id in declaration before ‘(’ token
+  811 |   int StateMachine::getInput()
+      |                             ^
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp:820:42: error: qualified-id in declaration before ‘(’ token
+  820 |   void StateMachine::requestKeyboardInput()
+      |                                          ^
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp:829:30: error: qualified-id in declaration before ‘(’ token
+  829 |   void StateMachine::setInput(int input)
+      |                              ^
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp:836:38: error: qualified-id in declaration before ‘(’ token
+  836 |   void StateMachine::getKeyboardInput()
+      |                                      ^
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp:846:38: error: qualified-id in declaration before ‘(’ token
+  846 |   void StateMachine::goalPoseCallback(const geometry_msgs::PoseStamped::ConstPtr &msg)
+      |                                      ^
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp:861:35: error: qualified-id in declaration before ‘(’ token
+  861 |   void StateMachine::loadObstacles()
+      |                                   ^
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp:943:42: error: qualified-id in declaration before ‘(’ token
+  943 |   void StateMachine::initializeObjPlanner()
+      |                                          ^
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp:986:43: error: qualified-id in declaration before ‘(’ token
+  986 |   void StateMachine::updateObjPlannerState()
+      |                                           ^
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp:1115:49: error: qualified-id in declaration before ‘(’ token
+ 1115 |   void StateMachine::publishObjPlannerTrajectory()
+      |                                                 ^
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp:1159:51: error: qualified-id in declaration before ‘(’ token
+ 1159 |   void StateMachine::publishSensorFOVVisualization()
+      |                                                   ^
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp:1250:39: error: qualified-id in declaration before ‘(’ token
+ 1250 |   void StateMachine::initializeContext()
+      |                                       ^
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp:1285:33: error: qualified-id in declaration before ‘(’ token
+ 1285 |   void StateMachine::changeState(const std::string& new_state_id)
+      |                                 ^
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp: At global scope:
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp:1319:1: error: expected ‘}’ at end of input
+ 1319 | } // namespace statemachine
+      | ^
+/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/state_machine.cpp:43:1: note: to match this ‘{’
+   43 | {
+      | ^
+make[2]: *** [CMakeFiles/state_machine.dir/build.make:76：CMakeFiles/state_machine.dir/src/state_machine.cpp.o] 错误 1
+make[1]: *** [CMakeFiles/Makefile2:2702：CMakeFiles/state_machine.dir/all] 错误 2
+make: *** [Makefile:146：all] 错误 2

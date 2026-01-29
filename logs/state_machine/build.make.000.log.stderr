@@ -1,0 +1,23 @@
+In file included from /home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/egoplanner_wrapper.cpp:14:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/include/state_machine/egoplanner_wrapper.h:38:10: fatal error: plan_manage/planner_interface.h: No such file or directory
+   38 | #include <plan_manage/planner_interface.h>
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+In file included from /home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/include/state_machine/state_machine.h:74,
+                 from /home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine_node.cpp:44:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/include/state_machine/egoplanner_wrapper.h:38:10: fatal error: plan_manage/planner_interface.h: No such file or directory
+   38 | #include <plan_manage/planner_interface.h>
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+make[2]: *** [CMakeFiles/state_machine.dir/build.make:90: CMakeFiles/state_machine.dir/src/egoplanner_wrapper.cpp.o] Error 1
+make[2]: *** Waiting for unfinished jobs....
+make[2]: *** [CMakeFiles/state_machine.dir/build.make:104: CMakeFiles/state_machine.dir/src/state_machine_node.cpp.o] Error 1
+In file included from /home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/include/state_machine/state_machine.h:74,
+                 from /home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:43:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/include/state_machine/egoplanner_wrapper.h:38:10: fatal error: plan_manage/planner_interface.h: No such file or directory
+   38 | #include <plan_manage/planner_interface.h>
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+make[2]: *** [CMakeFiles/state_machine.dir/build.make:76: CMakeFiles/state_machine.dir/src/state_machine.cpp.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:2647: CMakeFiles/state_machine.dir/all] Error 2
+make: *** [Makefile:146: all] Error 2

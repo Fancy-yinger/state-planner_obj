@@ -1,0 +1,8 @@
+prefix=/home/yy/UAV/state-planner_ws/state-planner_obj6.1/install
+
+Name: state_machine
+Description: Description of state_machine
+Version: 0.0.0
+Cflags: -I${prefix}/include
+Libs: -L${prefix}/lib -lstate_machine
+Requires: roscpp

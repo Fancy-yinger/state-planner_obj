@@ -1,0 +1,26 @@
+In file included from /home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:1:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_env/include/plan_env/sdf_map.h:5:10: fatal error: Eigen/Dense: No such file or directory
+    5 | #include <Eigen/Dense>
+      |          ^~~~~~~~~~~~~
+compilation terminated.
+make[2]: *** [egoplanner/plan_env/CMakeFiles/local_map.dir/build.make:76: egoplanner/plan_env/CMakeFiles/local_map.dir/src/sdf_map.cpp.o] Error 1
+make[1]: *** [CMakeFiles/Makefile2:2835: egoplanner/plan_env/CMakeFiles/local_map.dir/all] Error 2
+make[1]: *** Waiting for unfinished jobs....
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/bspline_optimizer.cpp: In member function ‘std::vector<std::vector<Eigen::Matrix<double, 3, 1> > > ego_planner::BsplineOptimizer::initControlPoints(Eigen::MatrixXd&, bool)’:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/bspline_optimizer.cpp:61:16: warning: ‘out_id’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+   61 |     int in_id, out_id;
+      |                ^~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/bspline_optimizer.cpp:61:9: warning: ‘in_id’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+   61 |     int in_id, out_id;
+      |         ^~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp: In member function ‘void ego_planner::UniformBspline::getMeanAndMaxVel(double&, double&)’:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:336:27: warning: ‘tmp’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+  336 |     for (double t = tm; t <= tmp; t += 0.01)
+      |                         ~~^~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:336:27: warning: ‘tm’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp: In member function ‘void ego_planner::UniformBspline::getMeanAndMaxAcc(double&, double&)’:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:362:27: warning: ‘tmp’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+  362 |     for (double t = tm; t <= tmp; t += 0.01)
+      |                         ~~^~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:362:27: warning: ‘tm’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+make: *** [Makefile:146: all] Error 2

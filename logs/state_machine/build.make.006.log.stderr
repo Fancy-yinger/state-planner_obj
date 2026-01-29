@@ -1,0 +1,68 @@
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:[m[K In member function ‘[01m[Kvoid statemachine::StateMachine::updateState()[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:437:36:[m[K [01;31m[Kerror: [m[Kqualified-id in declaration before ‘[01m[K([m[K’ token
+  437 |   void StateMachine::publishCommand[01;31m[K([m[K)
+      |                                    [01;31m[K^[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:526:38:[m[K [01;31m[Kerror: [m[Kqualified-id in declaration before ‘[01m[K([m[K’ token
+  526 |   void StateMachine::sendNextWaypoint[01;31m[K([m[Kint index)
+      |                                      [01;31m[K^[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:542:35:[m[K [01;31m[Kerror: [m[Kqualified-id in declaration before ‘[01m[K([m[K’ token
+  542 |   void StateMachine::readWaypoints[01;31m[K([m[K)
+      |                                   [01;31m[K^[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:593:35:[m[K [01;31m[Kerror: [m[Kqualified-id in declaration before ‘[01m[K([m[K’ token
+  593 |   bool StateMachine::wpConvergence[01;31m[K([m[Kgeometry_msgs::PoseStamped pose1, geometry_msgs::PoseStamped pose2)
+      |                                   [01;31m[K^[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:614:31:[m[K [01;31m[Kerror: [m[Kqualified-id in declaration before ‘[01m[K([m[K’ token
+  614 |   bool StateMachine::wpStopped[01;31m[K([m[K)
+      |                               [01;31m[K^[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:639:37:[m[K [01;31m[Kerror: [m[Kqualified-id in declaration before ‘[01m[K([m[K’ token
+  639 |   double StateMachine::timeToContact[01;31m[K([m[Kgeometry_msgs::PoseStamped pose1, geometry_msgs::PoseStamped pose2)
+      |                                     [01;31m[K^[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:677:35:[m[K [01;31m[Kerror: [m[Kqualified-id in declaration before ‘[01m[K([m[K’ token
+  677 |   void StateMachine::initializeFCU[01;31m[K([m[K)
+      |                                   [01;31m[K^[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:727:42:[m[K [01;31m[Kerror: [m[Kqualified-id in declaration before ‘[01m[K([m[K’ token
+  727 |   void StateMachine::initializePublishers[01;31m[K([m[K)
+      |                                          [01;31m[K^[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:745:43:[m[K [01;31m[Kerror: [m[Kqualified-id in declaration before ‘[01m[K([m[K’ token
+  745 |   void StateMachine::initializeSubscribers[01;31m[K([m[K)
+      |                                           [01;31m[K^[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:764:40:[m[K [01;31m[Kerror: [m[Kqualified-id in declaration before ‘[01m[K([m[K’ token
+  764 |   void StateMachine::initializeServices[01;31m[K([m[K)
+      |                                        [01;31m[K^[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:783:42:[m[K [01;31m[Kerror: [m[Kqualified-id in declaration before ‘[01m[K([m[K’ token
+  783 |   void StateMachine::initializeParameters[01;31m[K([m[K)
+      |                                          [01;31m[K^[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:880:29:[m[K [01;31m[Kerror: [m[Kqualified-id in declaration before ‘[01m[K([m[K’ token
+  880 |   int StateMachine::getInput[01;31m[K([m[K)
+      |                             [01;31m[K^[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:889:42:[m[K [01;31m[Kerror: [m[Kqualified-id in declaration before ‘[01m[K([m[K’ token
+  889 |   void StateMachine::requestKeyboardInput[01;31m[K([m[K)
+      |                                          [01;31m[K^[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:898:30:[m[K [01;31m[Kerror: [m[Kqualified-id in declaration before ‘[01m[K([m[K’ token
+  898 |   void StateMachine::setInput[01;31m[K([m[Kint input)
+      |                              [01;31m[K^[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:905:38:[m[K [01;31m[Kerror: [m[Kqualified-id in declaration before ‘[01m[K([m[K’ token
+  905 |   void StateMachine::getKeyboardInput[01;31m[K([m[K)
+      |                                      [01;31m[K^[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:915:38:[m[K [01;31m[Kerror: [m[Kqualified-id in declaration before ‘[01m[K([m[K’ token
+  915 |   void StateMachine::goalPoseCallback[01;31m[K([m[Kconst geometry_msgs::PoseStamped::ConstPtr &msg)
+      |                                      [01;31m[K^[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:929:42:[m[K [01;31m[Kerror: [m[Kqualified-id in declaration before ‘[01m[K([m[K’ token
+  929 |   void StateMachine::initializeEgoPlanner[01;31m[K([m[K)
+      |                                          [01;31m[K^[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:966:43:[m[K [01;31m[Kerror: [m[Kqualified-id in declaration before ‘[01m[K([m[K’ token
+  966 |   void StateMachine::updateEgoPlannerState[01;31m[K([m[K)
+      |                                           [01;31m[K^[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:1082:49:[m[K [01;31m[Kerror: [m[Kqualified-id in declaration before ‘[01m[K([m[K’ token
+ 1082 |   void StateMachine::publishEgoPlannerTrajectory[01;31m[K([m[K)
+      |                                                 [01;31m[K^[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:[m[K At global scope:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:1111:1:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K}[m[K’ at end of input
+ 1111 | [01;31m[K}[m[K // namespace statemachine
+      | [01;31m[K^[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:50:1:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K{[m[K’
+   50 | [01;36m[K{[m[K
+      | [01;36m[K^[m[K
+make[2]: *** [CMakeFiles/state_machine.dir/build.make:76：CMakeFiles/state_machine.dir/src/state_machine.cpp.o] 错误 1
+make[1]: *** [CMakeFiles/Makefile2:2647：CMakeFiles/state_machine.dir/all] 错误 2
+make: *** [Makefile:146：all] 错误 2

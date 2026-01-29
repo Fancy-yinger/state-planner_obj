@@ -1,0 +1,10 @@
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.4/src/sloth-core/egoplanner/plan_manage/src/planner_interface.cpp:[m[K In member function ‘[01m[Kvoid ego_planner::PlannerInterface::setObstacles(std::vector<ego_planner::ObstacleInfo>&, Eigen::Vector3d)[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.4/src/sloth-core/egoplanner/plan_manage/src/planner_interface.cpp:80:9:[m[K [01;31m[Kerror: [m[K‘[01m[KROS_INFO_THROTTLE[m[K’ was not declared in this scope
+   80 |         [01;31m[KROS_INFO_THROTTLE[m[K(2.0, "🔍 Sensing: %.1fm radius, %.1fm height | Drone: (%.2f, %.2f, %.2f)",
+      |         [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.4/src/sloth-core/egoplanner/plan_manage/src/planner_interface.cpp:106:9:[m[K [01;31m[Kerror: [m[K‘[01m[KROS_DEBUG[m[K’ was not declared in this scope
+  106 |         [01;31m[KROS_DEBUG[m[K("🧹 Clearing map: [%.1f, %.1f] x [%.1f, %.1f] x [%.1f, %.1f]",
+      |         [01;31m[K^~~~~~~~~[m[K
+make[2]: *** [CMakeFiles/state_machine.dir/build.make:118：CMakeFiles/state_machine.dir/home/yy/UAV/state-planner_ws/state-planner_ego4.4/src/sloth-core/egoplanner/plan_manage/src/planner_interface.cpp.o] 错误 1
+make[1]: *** [CMakeFiles/Makefile2:2702：CMakeFiles/state_machine.dir/all] 错误 2
+make: *** [Makefile:146：all] 错误 2

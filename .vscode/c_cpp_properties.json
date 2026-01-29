@@ -1,0 +1,38 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/yy/plane/state-planner/devel/include/**",
+        "/home/yy/gazebo_ws/devel/include/**",
+        "/opt/ros/noetic/include/**",
+        "/home/yy/plane/state-planner/src/mavros_controllers/controller_msgs/include/**",
+        "/home/yy/plane/state-planner/src/eigen_checks/include/**",
+        "/home/yy/gazebo_ws/src/gazebo_ros_pkgs/gazebo_plugins/include/**",
+        "/home/yy/gazebo_ws/src/gazebo_ros_pkgs/gazebo_ros/include/**",
+        "/home/yy/gazebo_ws/src/gazebo_ros_pkgs/gazebo_ros_control/include/**",
+        "/home/yy/plane/state-planner/src/mavros_controllers/geometric_controller/include/**",
+        "/home/yy/plane/state-planner/src/mav_comm/mav_msgs/include/**",
+        "/home/yy/plane/state-planner/src/mav_comm/mav_planning_msgs/include/**",
+        "/home/yy/plane/state-planner/src/mav_trajectory_generation/mav_trajectory_generation/include/**",
+        "/home/yy/plane/state-planner/src/mav_trajectory_generation/mav_trajectory_generation_example/include/**",
+        "/home/yy/plane/state-planner/src/mav_trajectory_generation/mav_trajectory_generation_ros/include/**",
+        "/home/yy/plane/state-planner/src/mav_trajectory_generation/mav_visualization/include/**",
+        "/home/yy/plane/state-planner/src/nlopt/include/**",
+        "/home/yy/plane/state-planner/src/sloth-core/planner/include/**",
+        "/home/yy/plane/state-planner/src/sloth-core/state_machine/include/**",
+        "/home/yy/plane/state-planner/src/mavros_controllers/trajectory_publisher/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}

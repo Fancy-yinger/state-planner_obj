@@ -1,0 +1,47 @@
+In file included from [01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:1[m[K:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/include/bspline_opt/uniform_bspline.h:59:63:[m[K [01;31m[Kerror: [m[K‘[01m[Kvector[m[K’ does not name a type
+   59 |     static void parameterizeToBspline(const double &ts, const [01;31m[Kvector[m[K<Eigen::Vector3d> &point_set,
+      |                                                               [01;31m[K^~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/include/bspline_opt/uniform_bspline.h:59:69:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ or ‘[01m[K...[m[K’ before ‘[01m[K<[m[K’ token
+   59 |     static void parameterizeToBspline(const double &ts, const vector[01;31m[K<[m[KEigen::Vector3d> &point_set,
+      |                                                                     [01;31m[K^[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:[m[K In member function ‘[01m[KEigen::VectorXd ego_planner::UniformBspline::evaluateDeBoor(const double&)[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:76:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kvector[m[K’ was not declared in this scope
+   76 |     [01;31m[Kvector[m[K<Eigen::VectorXd> d;
+      |     [01;31m[K^~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:2:1:[m[K [01;36m[Knote: [m[K‘[01m[Kstd::vector[m[K’ is defined in header ‘[01m[K<vector>[m[K’; did you forget to ‘[01m[K#include <vector>[m[K’?
+    1 | #include "bspline_opt/uniform_bspline.h"
+  +++ |+[32m[K#include <vector>[m[K
+    2 | // #include <ros/ros.h>
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:76:27:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+   76 |     vector<Eigen::VectorXd[01;31m[K>[m[K d;
+      |                           [01;31m[K^[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:76:29:[m[K [01;31m[Kerror: [m[K‘[01m[Kd[m[K’ was not declared in this scope
+   76 |     vector<Eigen::VectorXd> [01;31m[Kd[m[K;
+      |                             [01;31m[K^[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:[m[K At global scope:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:211:70:[m[K [01;31m[Kerror: [m[K‘[01m[Kvector[m[K’ does not name a type
+  211 |   void UniformBspline::parameterizeToBspline(const double &ts, const [01;31m[Kvector[m[K<Eigen::Vector3d> &point_set,
+      |                                                                      [01;31m[K^~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:211:76:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ or ‘[01m[K...[m[K’ before ‘[01m[K<[m[K’ token
+  211 |   void UniformBspline::parameterizeToBspline(const double &ts, const vector[01;31m[K<[m[KEigen::Vector3d> &point_set,
+      |                                                                            [01;31m[K^[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:[m[K In static member function ‘[01m[Kstatic void ego_planner::UniformBspline::parameterizeToBspline(const double&, int)[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:221:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kpoint_set[m[K’ was not declared in this scope
+  221 |     if ([01;31m[Kpoint_set[m[K.size() <= 3)
+      |         [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:227:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kstart_end_derivative[m[K’ was not declared in this scope
+  227 |     if ([01;31m[Kstart_end_derivative[m[K.size() != 4)
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:232:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kpoint_set[m[K’ was not declared in this scope
+  232 |     int K = [01;31m[Kpoint_set[m[K.size();
+      |             [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:264:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kstart_end_derivative[m[K’ was not declared in this scope
+  264 |       bx(K + i) = [01;31m[Kstart_end_derivative[m[K[i](0);
+      |                   [01;31m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:275:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kctrl_pts[m[K’ was not declared in this scope
+  275 |     [01;31m[Kctrl_pts[m[K.resize(3, K + 2);
+      |     [01;31m[K^~~~~~~~[m[K
+make[2]: *** [CMakeFiles/bspline_opt.dir/build.make:76：CMakeFiles/bspline_opt.dir/src/uniform_bspline.cpp.o] 错误 1
+make[1]: *** [CMakeFiles/Makefile2:83：CMakeFiles/bspline_opt.dir/all] 错误 2
+make: *** [Makefile:91：all] 错误 2

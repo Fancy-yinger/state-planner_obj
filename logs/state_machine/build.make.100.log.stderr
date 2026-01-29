@@ -1,0 +1,54 @@
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj5.1/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:[m[K In member function ‘[01m[Kvoid statemachine::ObjPlannerWrapper::updateObstacles(const std::vector<geometry_msgs::Vector3_<std::allocator<void> > >&, const Vector3d&)[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj5.1/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:253:10:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kmap_reset[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+  253 |     bool [01;35m[Kmap_reset[m[K = false;
+      |          [01;35m[K^~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj5.1/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:[m[K In member function ‘[01m[Kvoid statemachine::ObjPlannerWrapper::updateObstacles(const std::vector<statemachine::ObjPlannerWrapper::BoxObstacle>&, const std::vector<statemachine::ObjPlannerWrapper::SphereObstacle>&, const Vector3d&)[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj5.1/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:342:10:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kmap_reset[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+  342 |     bool [01;35m[Kmap_reset[m[K = false;
+      |          [01;35m[K^~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj5.1/src/sloth-core/state_machine/src/state_machine.cpp:[m[K In member function ‘[01m[Kvoid statemachine::StateMachine::updateState()[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj5.1/src/sloth-core/state_machine/src/state_machine.cpp:132:9:[m[K [01;35m[Kwarning: [m[Kthis ‘[01m[Kif[m[K’ clause does not guard... [[01;35m[K-Wmisleading-indentation[m[K]
+  132 |         [01;35m[Kif[m[K(getInput() == 0)
+      |         [01;35m[K^~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj5.1/src/sloth-core/state_machine/src/state_machine.cpp:134:13:[m[K [01;36m[Knote: [m[K...this statement, but the latter is misleadingly indented as if it were guarded by the ‘[01m[Kif[m[K’
+  134 |             [01;36m[Kcontroller_activation_[m[K.data = true;
+      |             [01;36m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj5.1/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:[m[K In member function ‘[01m[Kbool statemachine::ObjPlannerWrapper::planTrajectory()[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj5.1/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:478:7:[m[K [01;31m[Kerror: [m[K‘[01m[Klocal_vel[m[K’ was not declared in this scope
+  478 |       [01;31m[Klocal_vel[m[K = direction_to_target * max_vel_;
+      |       [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj5.1/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:483:7:[m[K [01;31m[Kerror: [m[K‘[01m[Klocal_vel[m[K’ was not declared in this scope
+  483 |       [01;31m[Klocal_vel[m[K = Eigen::Vector3d::Zero();
+      |       [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj5.1/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:487:5:[m[K [01;31m[Kerror: [m[K‘[01m[Klocal_target[m[K’ was not declared in this scope; did you mean ‘[01m[Kraw_target[m[K’?
+  487 |     [01;31m[Klocal_target[m[K = raw_target; // 默认使用原始目标
+      |     [01;31m[K^~~~~~~~~~~~[m[K
+      |     [32m[Kraw_target[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj5.1/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:526:11:[m[K [01;31m[Kerror: [m[K‘[01m[Klocal_vel[m[K’ was not declared in this scope
+  526 |           [01;31m[Klocal_vel[m[K = best_dir * max_vel_;
+      |           [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj5.1/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:538:9:[m[K [01;31m[Kerror: [m[K‘[01m[Klocal_vel[m[K’ was not declared in this scope
+  538 |         [01;31m[Klocal_vel[m[K = Eigen::Vector3d::Zero();
+      |         [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj5.1/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:577:40:[m[K [01;31m[Kerror: [m[K‘[01m[Klocal_vel[m[K’ was not declared in this scope
+  577 |       wp.vx = start_vel.x() + ratio * ([01;31m[Klocal_vel[m[K.x() - start_vel.x());
+      |                                        [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj5.1/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:590:22:[m[K [01;31m[Kerror: [m[K‘[01m[Klocal_vel[m[K’ was not declared in this scope
+  590 |     goal_pt_msg.vx = [01;31m[Klocal_vel[m[K.x(); goal_pt_msg.vy = local_vel.y(); goal_pt_msg.vz = local_vel.z();
+      |                      [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj5.1/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:[m[K In member function ‘[01m[Kbool statemachine::ObjPlannerWrapper::getSetpointAtTime(double, controller_msgs::FlatTarget&)[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj5.1/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:1024:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<obj_planner::PathPoint>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+ 1024 |     for (int i = 0; [01;35m[Ki < trajectory_points_.size() - 1[m[K; ++i)
+      |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj5.1/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:[m[K In member function ‘[01m[Kbool statemachine::ObjPlannerWrapper::getLocalTargetFromPath(double, Eigen::Vector3d&, Eigen::Vector3d&)[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj5.1/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:1194:44:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K-Wsign-compare[m[K]
+ 1194 |       const Eigen::Vector3d& wp_start = ([01;35m[Ki == closest_seg[m[K) ? current_point : global_waypoints_[i];
+      |                                          [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj5.1/src/sloth-core/state_machine/src/state_machine.cpp:[m[K In member function ‘[01m[Kvoid statemachine::StateMachine::getKeyboardInput()[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj5.1/src/sloth-core/state_machine/src/state_machine.cpp:1004:9:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kinput[m[K’ [[01;35m[K-Wunused-variable[m[K]
+ 1004 |     int [01;35m[Kinput[m[K;
+      |         [01;35m[K^~~~~[m[K
+make[2]: *** [CMakeFiles/state_machine.dir/build.make:90：CMakeFiles/state_machine.dir/src/objplanner_wrapper.cpp.o] 错误 1
+make[2]: *** 正在等待未完成的任务....
+make[1]: *** [CMakeFiles/Makefile2:2702：CMakeFiles/state_machine.dir/all] 错误 2
+make: *** [Makefile:146：all] 错误 2

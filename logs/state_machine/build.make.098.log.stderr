@@ -1,0 +1,11 @@
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj5.1/src/sloth-core/state_machine/src/state_machine.cpp:[m[K In member function ‘[01m[Kvoid statemachine::StateMachine::updateState()[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj5.1/src/sloth-core/state_machine/src/state_machine.cpp:132:9:[m[K [01;35m[Kwarning: [m[Kthis ‘[01m[Kif[m[K’ clause does not guard... [[01;35m[K-Wmisleading-indentation[m[K]
+  132 |         [01;35m[Kif[m[K(getInput() == 0)
+      |         [01;35m[K^~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj5.1/src/sloth-core/state_machine/src/state_machine.cpp:134:13:[m[K [01;36m[Knote: [m[K...this statement, but the latter is misleadingly indented as if it were guarded by the ‘[01m[Kif[m[K’
+  134 |             [01;36m[Kcontroller_activation_[m[K.data = true;
+      |             [01;36m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj5.1/src/sloth-core/state_machine/src/state_machine.cpp:[m[K In member function ‘[01m[Kvoid statemachine::StateMachine::getKeyboardInput()[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj5.1/src/sloth-core/state_machine/src/state_machine.cpp:1006:9:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kinput[m[K’ [[01;35m[K-Wunused-variable[m[K]
+ 1006 |     int [01;35m[Kinput[m[K;
+      |         [01;35m[K^~~~~[m[K

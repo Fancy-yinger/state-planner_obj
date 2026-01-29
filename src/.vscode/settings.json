@@ -1,0 +1,12 @@
+{
+    "python.autoComplete.extraPaths": [
+        "/home/yy/plane/state-planner/devel/lib/python3/dist-packages",
+        "/home/yy/gazebo_ws/devel/lib/python3/dist-packages",
+        "/opt/ros/noetic/lib/python3/dist-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/home/yy/plane/state-planner/devel/lib/python3/dist-packages",
+        "/home/yy/gazebo_ws/devel/lib/python3/dist-packages",
+        "/opt/ros/noetic/lib/python3/dist-packages"
+    ]
+}

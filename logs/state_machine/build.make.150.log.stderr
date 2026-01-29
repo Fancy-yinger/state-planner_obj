@@ -1,0 +1,4 @@
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj6.1/src/sloth-core/state_machine/src/state_machine.cpp:[m[K In member function ‘[01m[Kvoid statemachine::StateMachine::getKeyboardInput()[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj6.1/src/sloth-core/state_machine/src/state_machine.cpp:852:9:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kinput[m[K’ [[01;35m[K-Wunused-variable[m[K]
+  852 |     int [01;35m[Kinput[m[K;
+      |         [01;35m[K^~~~~[m[K

@@ -1,0 +1,52 @@
+In file included from [01m[K/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:16[m[K:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/include/state_machine/objplanner_wrapper.h:193:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kvisualization_msgs[m[K’ does not name a type
+  193 |     [01;31m[Kvisualization_msgs[m[K::Marker history_marker_;
+      |     [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:[m[K In constructor ‘[01m[Kstatemachine::ObjPlannerWrapper::ObjPlannerWrapper()[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:36:7:[m[K [01;31m[Kerror: [m[Kclass ‘[01m[Kstatemachine::ObjPlannerWrapper[m[K’ does not have any field named ‘[01m[Ktrajectory_start_time_[m[K’
+   36 |       [01;31m[Ktrajectory_start_time_[m[K(ros::Time(0)),  // 【新增】初始化轨迹开始时间
+      |       [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:[m[K In member function ‘[01m[Kbool statemachine::ObjPlannerWrapper::init(double, double, double, double, double, double, double)[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:131:5:[m[K [01;31m[Kerror: [m[K‘[01m[Khistory_marker_[m[K’ was not declared in this scope
+  131 |     [01;31m[Khistory_marker_[m[K.header.frame_id = "world";
+      |     [01;31m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:[m[K In member function ‘[01m[Kvoid statemachine::ObjPlannerWrapper::updateDroneState(const PoseStamped&, const TwistStamped&)[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:385:9:[m[K [01;31m[Kerror: [m[K‘[01m[Khistory_marker_[m[K’ was not declared in this scope
+  385 |         [01;31m[Khistory_marker_[m[K.points.push_back(pt);
+      |         [01;31m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:[m[K In member function ‘[01m[Kbool statemachine::ObjPlannerWrapper::planTrajectory()[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:623:10:[m[K [01;31m[Kerror: [m[K‘[01m[Ktrajectory_start_time_[m[K’ was not declared in this scope
+  623 |     if (![01;31m[Ktrajectory_start_time_[m[K.isZero()) {
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:880:7:[m[K [01;31m[Kerror: [m[K‘[01m[Ktrajectory_start_time_[m[K’ was not declared in this scope
+  880 |       [01;31m[Ktrajectory_start_time_[m[K = ros::Time::now();
+      |       [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:[m[K In member function ‘[01m[Kvoid statemachine::ObjPlannerWrapper::publishTrajectoryVisualization()[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:1066:10:[m[K [01;31m[Kerror: [m[K‘[01m[Ktrajectory_history_[m[K’ was not declared in this scope; did you mean ‘[01m[Ktrajectory_vis_pub_[m[K’?
+ 1066 |     if (![01;31m[Ktrajectory_history_[m[K.empty())
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+      |          [32m[Ktrajectory_vis_pub_[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:1099:10:[m[K [01;31m[Kerror: [m[K‘[01m[Ktrajectory_start_time_[m[K’ was not declared in this scope
+ 1099 |     if (![01;31m[Ktrajectory_start_time_[m[K.isZero())
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:[m[K In member function ‘[01m[Kvoid statemachine::ObjPlannerWrapper::addTrajectoryToHistory(const Point&)[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:1189:5:[m[K [01;31m[Kerror: [m[K‘[01m[Ktrajectory_history_[m[K’ was not declared in this scope; did you mean ‘[01m[Ktrajectory_vis_pub_[m[K’?
+ 1189 |     [01;31m[Ktrajectory_history_[m[K.push_back(point);
+      |     [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+      |     [32m[Ktrajectory_vis_pub_[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:[m[K In member function ‘[01m[Kvoid statemachine::ObjPlannerWrapper::clearTrajectoryHistory()[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:1201:5:[m[K [01;31m[Kerror: [m[K‘[01m[Ktrajectory_history_[m[K’ was not declared in this scope; did you mean ‘[01m[Ktrajectory_vis_pub_[m[K’?
+ 1201 |     [01;31m[Ktrajectory_history_[m[K.clear();
+      |     [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+      |     [32m[Ktrajectory_vis_pub_[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:[m[K In member function ‘[01m[Kbool statemachine::ObjPlannerWrapper::getSetpointAtTime(double, controller_msgs::FlatTarget&)[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:1285:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<obj_planner::PathPoint>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+ 1285 |     for (int i = 0; [01;35m[Ki < trajectory_points_.size() - 1[m[K; ++i)
+      |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:[m[K In member function ‘[01m[Kbool statemachine::ObjPlannerWrapper::getLocalTargetFromPath(double, Eigen::Vector3d&, Eigen::Vector3d&)[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:1455:44:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K-Wsign-compare[m[K]
+ 1455 |       const Eigen::Vector3d& wp_start = ([01;35m[Ki == closest_seg[m[K) ? current_point : global_waypoints_[i];
+      |                                          [01;35m[K~~^~~~~~~~~~~~~~[m[K
+make[2]: *** [CMakeFiles/state_machine.dir/build.make:90：CMakeFiles/state_machine.dir/src/objplanner_wrapper.cpp.o] 错误 1
+make[1]: *** [CMakeFiles/Makefile2:2702：CMakeFiles/state_machine.dir/all] 错误 2
+make: *** [Makefile:146：all] 错误 2

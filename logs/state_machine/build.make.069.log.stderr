@@ -1,0 +1,40 @@
+/home/yy/UAV/state-planner_ws/state-planner_ego4.4/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp: In member function ‘void SDFMap::updateESDF3d()’:
+/home/yy/UAV/state-planner_ws/state-planner_ego4.4/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:352:5: warning: this ‘for’ clause does not guard... [-Wmisleading-indentation]
+  352 |     for (int y = esdf_min_(1); y <= esdf_max_(1); ++y)
+      |     ^~~
+/home/yy/UAV/state-planner_ws/state-planner_ego4.4/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:363:7: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘for’
+  363 |       auto t2 = std::chrono::high_resolution_clock::now(); // 【新增】结束计时
+      |       ^~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego4.4/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp: In member function ‘void SDFMap::raycastProcess()’:
+/home/yy/UAV/state-planner_ws/state-planner_ego4.4/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:650:10: warning: variable ‘max_x’ set but not used [-Wunused-but-set-variable]
+  650 |   double max_x, max_y, max_z, min_x, min_y, min_z;
+      |          ^~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego4.4/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:650:17: warning: variable ‘max_y’ set but not used [-Wunused-but-set-variable]
+  650 |   double max_x, max_y, max_z, min_x, min_y, min_z;
+      |                 ^~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego4.4/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:650:24: warning: variable ‘max_z’ set but not used [-Wunused-but-set-variable]
+  650 |   double max_x, max_y, max_z, min_x, min_y, min_z;
+      |                        ^~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego4.4/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:650:31: warning: variable ‘min_x’ set but not used [-Wunused-but-set-variable]
+  650 |   double max_x, max_y, max_z, min_x, min_y, min_z;
+      |                               ^~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego4.4/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:650:38: warning: variable ‘min_y’ set but not used [-Wunused-but-set-variable]
+  650 |   double max_x, max_y, max_z, min_x, min_y, min_z;
+      |                                      ^~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego4.4/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:650:45: warning: variable ‘min_z’ set but not used [-Wunused-but-set-variable]
+  650 |   double max_x, max_y, max_z, min_x, min_y, min_z;
+      |                                             ^~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego4.4/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp: In member function ‘void SDFMap::checkDist()’:
+/home/yy/UAV/state-planner_ws/state-planner_ego4.4/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:860:16: warning: unused variable ‘dist’ [-Wunused-variable]
+  860 |         double dist = getDistWithGradTrilinear(pos, grad);
+      |                ^~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego4.4/src/sloth-core/egoplanner/plan_manage/src/planner_interface.cpp: In member function ‘void ego_planner::PlannerInterface::setObstacles(std::vector<ego_planner::ObstacleInfo>&, Eigen::Vector3d)’:
+/home/yy/UAV/state-planner_ws/state-planner_ego4.4/src/sloth-core/egoplanner/plan_manage/src/planner_interface.cpp:80:9: error: ‘ROS_INFO_THROTTLE’ was not declared in this scope
+   80 |         ROS_INFO_THROTTLE(2.0, "🔍 Sensing: %.1fm radius, %.1fm height | Drone: (%.2f, %.2f, %.2f)",
+      |         ^~~~~~~~~~~~~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego4.4/src/sloth-core/egoplanner/plan_manage/src/planner_interface.cpp:106:9: error: ‘ROS_DEBUG’ was not declared in this scope
+  106 |         ROS_DEBUG("🧹 Clearing map: [%.1f, %.1f] x [%.1f, %.1f] x [%.1f, %.1f]",
+      |         ^~~~~~~~~
+make[2]: *** [CMakeFiles/state_machine.dir/build.make:118：CMakeFiles/state_machine.dir/home/yy/UAV/state-planner_ws/state-planner_ego4.4/src/sloth-core/egoplanner/plan_manage/src/planner_interface.cpp.o] 错误 1
+make[1]: *** [CMakeFiles/Makefile2:2702：CMakeFiles/state_machine.dir/all] 错误 2
+make: *** [Makefile:146：all] 错误 2

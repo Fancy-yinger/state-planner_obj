@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/home/yy/UAV/state-planner_ws/state-planner_obj6.1/build/nlopt/CMakeFiles/nlopt_src"
+		},
+		{
+			"file" : "/home/yy/UAV/state-planner_ws/state-planner_obj6.1/build/nlopt/CMakeFiles/nlopt_src.rule"
+		},
+		{
+			"file" : "/home/yy/UAV/state-planner_ws/state-planner_obj6.1/build/nlopt/CMakeFiles/nlopt_src-complete.rule"
+		},
+		{
+			"file" : "/home/yy/UAV/state-planner_ws/state-planner_obj6.1/build/nlopt/nlopt_src-prefix/src/nlopt_src-stamp/nlopt_src-build.rule"
+		},
+		{
+			"file" : "/home/yy/UAV/state-planner_ws/state-planner_obj6.1/build/nlopt/nlopt_src-prefix/src/nlopt_src-stamp/nlopt_src-configure.rule"
+		},
+		{
+			"file" : "/home/yy/UAV/state-planner_ws/state-planner_obj6.1/build/nlopt/nlopt_src-prefix/src/nlopt_src-stamp/nlopt_src-download.rule"
+		},
+		{
+			"file" : "/home/yy/UAV/state-planner_ws/state-planner_obj6.1/build/nlopt/nlopt_src-prefix/src/nlopt_src-stamp/nlopt_src-install.rule"
+		},
+		{
+			"file" : "/home/yy/UAV/state-planner_ws/state-planner_obj6.1/build/nlopt/nlopt_src-prefix/src/nlopt_src-stamp/nlopt_src-mkdir.rule"
+		},
+		{
+			"file" : "/home/yy/UAV/state-planner_ws/state-planner_obj6.1/build/nlopt/nlopt_src-prefix/src/nlopt_src-stamp/nlopt_src-patch.rule"
+		},
+		{
+			"file" : "/home/yy/UAV/state-planner_ws/state-planner_obj6.1/build/nlopt/nlopt_src-prefix/src/nlopt_src-stamp/nlopt_src-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"nlopt_src"
+		],
+		"name" : "nlopt_src"
+	}
+}

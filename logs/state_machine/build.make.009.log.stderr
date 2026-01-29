@@ -1,0 +1,107 @@
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp: In member function ‘void SDFMap::updateESDF3d()’:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:352:5: warning: this ‘for’ clause does not guard... [-Wmisleading-indentation]
+  352 |     for (int y = esdf_min_(1); y <= esdf_max_(1); ++y)
+      |     ^~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:363:7: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘for’
+  363 |       auto t2 = std::chrono::high_resolution_clock::now(); // 【新增】结束计时
+      |       ^~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp: In member function ‘void SDFMap::raycastProcess()’:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:650:10: warning: variable ‘max_x’ set but not used [-Wunused-but-set-variable]
+  650 |   double max_x, max_y, max_z, min_x, min_y, min_z;
+      |          ^~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:650:17: warning: variable ‘max_y’ set but not used [-Wunused-but-set-variable]
+  650 |   double max_x, max_y, max_z, min_x, min_y, min_z;
+      |                 ^~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:650:24: warning: variable ‘max_z’ set but not used [-Wunused-but-set-variable]
+  650 |   double max_x, max_y, max_z, min_x, min_y, min_z;
+      |                        ^~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:650:31: warning: variable ‘min_x’ set but not used [-Wunused-but-set-variable]
+  650 |   double max_x, max_y, max_z, min_x, min_y, min_z;
+      |                               ^~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:650:38: warning: variable ‘min_y’ set but not used [-Wunused-but-set-variable]
+  650 |   double max_x, max_y, max_z, min_x, min_y, min_z;
+      |                                      ^~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:650:45: warning: variable ‘min_z’ set but not used [-Wunused-but-set-variable]
+  650 |   double max_x, max_y, max_z, min_x, min_y, min_z;
+      |                                             ^~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp: In member function ‘void SDFMap::checkDist()’:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:857:16: warning: unused variable ‘dist’ [-Wunused-variable]
+  857 |         double dist = getDistWithGradTrilinear(pos, grad);
+      |                ^~~~
+/usr/bin/ld: /home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/../egoplanner/plan_manage/build/libego_planner.a(planner_interface.o): in function `ego_planner::PlannerInterface::initEsdfMap(double, double, double, double, Eigen::Matrix<double, 3, 1, 0, 3, 1>, double)':
+planner_interface.cpp:(.text+0x3b3): undefined reference to `SDFMap::initMap(double, double, double, double, Eigen::Matrix<double, 3, 1, 0, 3, 1>, double)'
+/usr/bin/ld: planner_interface.cpp:(.text+0x3f8): undefined reference to `ego_planner::BsplineOptimizer::setParam()'
+/usr/bin/ld: planner_interface.cpp:(.text+0x422): undefined reference to `ego_planner::BsplineOptimizer::setEnvironment(std::shared_ptr<SDFMap> const&)'
+/usr/bin/ld: planner_interface.cpp:(.text+0x56c): undefined reference to `AStar::initGridMap(std::shared_ptr<SDFMap>, Eigen::Matrix<int, 3, 1, 0, 3, 1>)'
+/usr/bin/ld: /home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/../egoplanner/plan_manage/build/libego_planner.a(planner_interface.o): in function `ego_planner::PlannerInterface::setObstacles(std::vector<ego_planner::ObstacleInfo, std::allocator<ego_planner::ObstacleInfo> >&, Eigen::Matrix<double, 3, 1, 0, 3, 1>)':
+planner_interface.cpp:(.text+0xb68): undefined reference to `SDFMap::resetBuffer(Eigen::Matrix<double, 3, 1, 0, 3, 1>, Eigen::Matrix<double, 3, 1, 0, 3, 1>)'
+/usr/bin/ld: planner_interface.cpp:(.text+0x13e0): undefined reference to `SDFMap::addLaserPoints(Eigen::Matrix<double, 3, 1, 0, 3, 1>, int)'
+/usr/bin/ld: planner_interface.cpp:(.text+0x14a6): undefined reference to `SDFMap::startUpdateMapInfo()'
+/usr/bin/ld: /home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/../egoplanner/plan_manage/build/libego_planner.a(planner_interface.o): in function `ego_planner::PlannerInterface::reboundReplan(Eigen::Matrix<double, 3, 1, 0, 3, 1>, Eigen::Matrix<double, 3, 1, 0, 3, 1>, Eigen::Matrix<double, 3, 1, 0, 3, 1>, Eigen::Matrix<double, 3, 1, 0, 3, 1>, Eigen::Matrix<double, 3, 1, 0, 3, 1>, std::vector<Eigen::Matrix<double, 3, 1, 0, 3, 1>, std::allocator<Eigen::Matrix<double, 3, 1, 0, 3, 1> > >)':
+planner_interface.cpp:(.text+0x2017): undefined reference to `ego_planner::UniformBspline::parameterizeToBspline(double const&, std::vector<Eigen::Matrix<double, 3, 1, 0, 3, 1>, std::allocator<Eigen::Matrix<double, 3, 1, 0, 3, 1> > > const&, std::vector<Eigen::Matrix<double, 3, 1, 0, 3, 1>, std::allocator<Eigen::Matrix<double, 3, 1, 0, 3, 1> > > const&, Eigen::Matrix<double, -1, -1, 0, -1, -1>&)'
+/usr/bin/ld: planner_interface.cpp:(.text+0x2059): undefined reference to `ego_planner::BsplineOptimizer::initControlPoints(Eigen::Matrix<double, -1, -1, 0, -1, -1>&, bool)'
+/usr/bin/ld: planner_interface.cpp:(.text+0x20b7): undefined reference to `ego_planner::BsplineOptimizer::BsplineOptimizeTrajRebound(Eigen::Matrix<double, -1, -1, 0, -1, -1>&, double)'
+/usr/bin/ld: planner_interface.cpp:(.text+0x215c): undefined reference to `ego_planner::UniformBspline::UniformBspline(Eigen::Matrix<double, -1, -1, 0, -1, -1> const&, int const&, double const&)'
+/usr/bin/ld: planner_interface.cpp:(.text+0x2188): undefined reference to `ego_planner::UniformBspline::setPhysicalLimits(double const&, double const&, double const&)'
+/usr/bin/ld: planner_interface.cpp:(.text+0x21ad): undefined reference to `ego_planner::UniformBspline::checkFeasibility(double&, bool)'
+/usr/bin/ld: planner_interface.cpp:(.text+0x2263): undefined reference to `ego_planner::UniformBspline::UniformBspline(Eigen::Matrix<double, -1, -1, 0, -1, -1> const&, int const&, double const&)'
+/usr/bin/ld: planner_interface.cpp:(.text+0x228b): undefined reference to `ego_planner::UniformBspline::~UniformBspline()'
+/usr/bin/ld: planner_interface.cpp:(.text+0x231b): undefined reference to `ego_planner::UniformBspline::~UniformBspline()'
+/usr/bin/ld: planner_interface.cpp:(.text+0x2378): undefined reference to `ego_planner::UniformBspline::~UniformBspline()'
+/usr/bin/ld: planner_interface.cpp:(.text+0x23a8): undefined reference to `ego_planner::UniformBspline::~UniformBspline()'
+/usr/bin/ld: /home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/../egoplanner/plan_manage/build/libego_planner.a(planner_interface.o): in function `ego_planner::PlannerInterface::refineTrajAlgo(ego_planner::UniformBspline&, std::vector<Eigen::Matrix<double, 3, 1, 0, 3, 1>, std::allocator<Eigen::Matrix<double, 3, 1, 0, 3, 1> > >&, double, double&, Eigen::Matrix<double, -1, -1, 0, -1, -1>&)':
+planner_interface.cpp:(.text+0x24cf): undefined reference to `ego_planner::UniformBspline::UniformBspline(Eigen::Matrix<double, -1, -1, 0, -1, -1> const&, int const&, double const&)'
+/usr/bin/ld: planner_interface.cpp:(.text+0x24f7): undefined reference to `ego_planner::UniformBspline::~UniformBspline()'
+/usr/bin/ld: planner_interface.cpp:(.text+0x2506): undefined reference to `ego_planner::UniformBspline::getTimeSum()'
+/usr/bin/ld: planner_interface.cpp:(.text+0x257a): undefined reference to `ego_planner::UniformBspline::getTimeSum()'
+/usr/bin/ld: planner_interface.cpp:(.text+0x2664): undefined reference to `ego_planner::BsplineOptimizer::BsplineOptimizeTrajRefine(Eigen::Matrix<double, -1, -1, 0, -1, -1> const&, double, Eigen::Matrix<double, -1, -1, 0, -1, -1>&)'
+/usr/bin/ld: planner_interface.cpp:(.text+0x26a9): undefined reference to `ego_planner::UniformBspline::~UniformBspline()'
+/usr/bin/ld: /home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/../egoplanner/plan_manage/build/libego_planner.a(planner_interface.o): in function `ego_planner::PlannerInterface::updateTrajInfo(ego_planner::UniformBspline const&)':
+planner_interface.cpp:(.text+0x2758): undefined reference to `ego_planner::UniformBspline::getDerivative()'
+/usr/bin/ld: planner_interface.cpp:(.text+0x2781): undefined reference to `ego_planner::UniformBspline::~UniformBspline()'
+/usr/bin/ld: planner_interface.cpp:(.text+0x279e): undefined reference to `ego_planner::UniformBspline::getDerivative()'
+/usr/bin/ld: planner_interface.cpp:(.text+0x27c7): undefined reference to `ego_planner::UniformBspline::~UniformBspline()'
+/usr/bin/ld: planner_interface.cpp:(.text+0x282d): undefined reference to `ego_planner::UniformBspline::getTimeSum()'
+/usr/bin/ld: planner_interface.cpp:(.text+0x2879): undefined reference to `ego_planner::UniformBspline::~UniformBspline()'
+/usr/bin/ld: planner_interface.cpp:(.text+0x2897): undefined reference to `ego_planner::UniformBspline::~UniformBspline()'
+/usr/bin/ld: /home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/../egoplanner/plan_manage/build/libego_planner.a(planner_interface.o): in function `ego_planner::PlannerInterface::reparamBspline(ego_planner::UniformBspline&, std::vector<Eigen::Matrix<double, 3, 1, 0, 3, 1>, std::allocator<Eigen::Matrix<double, 3, 1, 0, 3, 1> > >&, double, Eigen::Matrix<double, -1, -1, 0, -1, -1>&, double&, double&)':
+planner_interface.cpp:(.text+0x2930): undefined reference to `ego_planner::UniformBspline::getTimeSum()'
+/usr/bin/ld: planner_interface.cpp:(.text+0x294f): undefined reference to `ego_planner::UniformBspline::getControlPoint()'
+/usr/bin/ld: planner_interface.cpp:(.text+0x2986): undefined reference to `ego_planner::UniformBspline::lengthenTime(double const&)'
+/usr/bin/ld: planner_interface.cpp:(.text+0x2995): undefined reference to `ego_planner::UniformBspline::getTimeSum()'
+/usr/bin/ld: planner_interface.cpp:(.text+0x2a88): undefined reference to `ego_planner::UniformBspline::parameterizeToBspline(double const&, std::vector<Eigen::Matrix<double, 3, 1, 0, 3, 1>, std::allocator<Eigen::Matrix<double, 3, 1, 0, 3, 1> > > const&, std::vector<Eigen::Matrix<double, 3, 1, 0, 3, 1>, std::allocator<Eigen::Matrix<double, 3, 1, 0, 3, 1> > > const&, Eigen::Matrix<double, -1, -1, 0, -1, -1>&)'
+/usr/bin/ld: /home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/../egoplanner/plan_manage/build/libego_planner.a(planner_interface.o): in function `ego_planner::PlannerInterface::getTraj()':
+planner_interface.cpp:(.text+0x2b86): undefined reference to `ego_planner::UniformBspline::getControlPoint()'
+/usr/bin/ld: planner_interface.cpp:(.text+0x2cae): undefined reference to `ego_planner::UniformBspline::getKnot()'
+/usr/bin/ld: planner_interface.cpp:(.text+0x2d82): undefined reference to `ego_planner::UniformBspline::UniformBspline(Eigen::Matrix<double, -1, -1, 0, -1, -1> const&, int const&, double const&)'
+/usr/bin/ld: planner_interface.cpp:(.text+0x2d9b): undefined reference to `ego_planner::UniformBspline::setKnot(Eigen::Matrix<double, -1, 1, 0, -1, 1> const&)'
+/usr/bin/ld: planner_interface.cpp:(.text+0x2dec): undefined reference to `ego_planner::UniformBspline::getDerivative()'
+/usr/bin/ld: planner_interface.cpp:(.text+0x2e14): undefined reference to `ego_planner::UniformBspline::~UniformBspline()'
+/usr/bin/ld: planner_interface.cpp:(.text+0x2e3d): undefined reference to `ego_planner::UniformBspline::getDerivative()'
+/usr/bin/ld: planner_interface.cpp:(.text+0x2e65): undefined reference to `ego_planner::UniformBspline::~UniformBspline()'
+/usr/bin/ld: planner_interface.cpp:(.text+0x2e81): undefined reference to `ego_planner::UniformBspline::getTimeSum()'
+/usr/bin/ld: planner_interface.cpp:(.text+0x37f6): undefined reference to `ego_planner::UniformBspline::~UniformBspline()'
+/usr/bin/ld: planner_interface.cpp:(.text+0x3861): undefined reference to `ego_planner::UniformBspline::~UniformBspline()'
+/usr/bin/ld: planner_interface.cpp:(.text+0x387c): undefined reference to `ego_planner::UniformBspline::~UniformBspline()'
+/usr/bin/ld: planner_interface.cpp:(.text+0x3906): undefined reference to `ego_planner::UniformBspline::~UniformBspline()'
+/usr/bin/ld: /home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/../egoplanner/plan_manage/build/libego_planner.a(planner_interface.o): in function `ego_planner::UniformBspline::evaluateDeBoorT(double const&)':
+planner_interface.cpp:(.text._ZN11ego_planner14UniformBspline15evaluateDeBoorTERKd[_ZN11ego_planner14UniformBspline15evaluateDeBoorTERKd]+0x71): undefined reference to `ego_planner::UniformBspline::evaluateDeBoor(double const&)'
+/usr/bin/ld: /home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/../egoplanner/plan_manage/build/libego_planner.a(planner_interface.o): in function `ego_planner::LocalTrajData::LocalTrajData()':
+planner_interface.cpp:(.text._ZN11ego_planner13LocalTrajDataC2Ev[_ZN11ego_planner13LocalTrajDataC5Ev]+0x6c): undefined reference to `ego_planner::UniformBspline::~UniformBspline()'
+/usr/bin/ld: planner_interface.cpp:(.text._ZN11ego_planner13LocalTrajDataC2Ev[_ZN11ego_planner13LocalTrajDataC5Ev]+0x85): undefined reference to `ego_planner::UniformBspline::~UniformBspline()'
+/usr/bin/ld: /home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/../egoplanner/plan_manage/build/libego_planner.a(planner_interface.o): in function `ego_planner::LocalTrajData::~LocalTrajData()':
+planner_interface.cpp:(.text._ZN11ego_planner13LocalTrajDataD2Ev[_ZN11ego_planner13LocalTrajDataD5Ev]+0x1e): undefined reference to `ego_planner::UniformBspline::~UniformBspline()'
+/usr/bin/ld: planner_interface.cpp:(.text._ZN11ego_planner13LocalTrajDataD2Ev[_ZN11ego_planner13LocalTrajDataD5Ev]+0x30): undefined reference to `ego_planner::UniformBspline::~UniformBspline()'
+/usr/bin/ld: planner_interface.cpp:(.text._ZN11ego_planner13LocalTrajDataD2Ev[_ZN11ego_planner13LocalTrajDataD5Ev]+0x40): undefined reference to `ego_planner::UniformBspline::~UniformBspline()'
+/usr/bin/ld: /home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/../egoplanner/plan_manage/build/libego_planner.a(planner_interface.o): in function `std::__shared_count<(__gnu_cxx::_Lock_policy)2>::__shared_count<AStar*>(AStar*)':
+planner_interface.cpp:(.text._ZNSt14__shared_countILN9__gnu_cxx12_Lock_policyE2EEC2IP5AStarEET_[_ZNSt14__shared_countILN9__gnu_cxx12_Lock_policyE2EEC5IP5AStarEET_]+0x5e): undefined reference to `AStar::~AStar()'
+/usr/bin/ld: /home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/../egoplanner/plan_manage/build/libego_planner.a(planner_interface.o): in function `void __gnu_cxx::new_allocator<ego_planner::UniformBspline>::destroy<ego_planner::UniformBspline>(ego_planner::UniformBspline*)':
+planner_interface.cpp:(.text._ZN9__gnu_cxx13new_allocatorIN11ego_planner14UniformBsplineEE7destroyIS2_EEvPT_[_ZN9__gnu_cxx13new_allocatorIN11ego_planner14UniformBsplineEE7destroyIS2_EEvPT_]+0x1c): undefined reference to `ego_planner::UniformBspline::~UniformBspline()'
+/usr/bin/ld: /home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/../egoplanner/plan_manage/build/libego_planner.a(planner_interface.o): in function `void std::_Destroy<ego_planner::UniformBspline>(ego_planner::UniformBspline*)':
+planner_interface.cpp:(.text._ZSt8_DestroyIN11ego_planner14UniformBsplineEEvPT_[_ZSt8_DestroyIN11ego_planner14UniformBsplineEEvPT_]+0x18): undefined reference to `ego_planner::UniformBspline::~UniformBspline()'
+/usr/bin/ld: /home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/../egoplanner/plan_manage/build/libego_planner.a(planner_interface.o): in function `std::_Sp_counted_ptr<AStar*, (__gnu_cxx::_Lock_policy)2>::_M_dispose()':
+planner_interface.cpp:(.text._ZNSt15_Sp_counted_ptrIP5AStarLN9__gnu_cxx12_Lock_policyE2EE10_M_disposeEv[_ZNSt15_Sp_counted_ptrIP5AStarLN9__gnu_cxx12_Lock_policyE2EE10_M_disposeEv]+0x22): undefined reference to `AStar::~AStar()'
+collect2: error: ld returned 1 exit status
+make[2]: *** [CMakeFiles/state_machine.dir/build.make:169: /home/yy/UAV/state-planner_ws/state-planner_ego3.0/devel/lib/state_machine/state_machine] Error 1
+make[1]: *** [CMakeFiles/Makefile2:2704: CMakeFiles/state_machine.dir/all] Error 2
+make: *** [Makefile:146: all] Error 2

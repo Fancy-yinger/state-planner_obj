@@ -1,0 +1,17 @@
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/bspline_optimizer.cpp: In member function ‘std::vector<std::vector<Eigen::Matrix<double, 3, 1> > > ego_planner::BsplineOptimizer::initControlPoints(Eigen::MatrixXd&, bool)’:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/bspline_optimizer.cpp:61:16: warning: ‘out_id’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+   61 |     int in_id, out_id;
+      |                ^~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/bspline_optimizer.cpp:61:9: warning: ‘in_id’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+   61 |     int in_id, out_id;
+      |         ^~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp: In member function ‘void ego_planner::UniformBspline::getMeanAndMaxVel(double&, double&)’:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:336:27: warning: ‘tmp’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+  336 |     for (double t = tm; t <= tmp; t += 0.01)
+      |                         ~~^~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:336:27: warning: ‘tm’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp: In member function ‘void ego_planner::UniformBspline::getMeanAndMaxAcc(double&, double&)’:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:362:27: warning: ‘tmp’ may be used uninitialized in this function [-Wmaybe-uninitialized]
+  362 |     for (double t = tm; t <= tmp; t += 0.01)
+      |                         ~~^~~~~~
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:362:27: warning: ‘tm’ may be used uninitialized in this function [-Wmaybe-uninitialized]

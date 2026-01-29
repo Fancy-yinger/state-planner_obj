@@ -1,0 +1,6 @@
+devel_space: /home/yy/UAV/state-planner_ws/state-planner_obj6.1/devel
+install: false
+install_space: /home/yy/UAV/state-planner_ws/state-planner_obj6.1/install
+profile: default
+source_space: /home/yy/UAV/state-planner_ws/state-planner_obj6.1/src
+workspace: /home/yy/UAV/state-planner_ws/state-planner_obj6.1

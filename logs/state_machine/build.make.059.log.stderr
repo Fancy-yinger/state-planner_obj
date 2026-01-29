@@ -1,0 +1,72 @@
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/egoplanner_wrapper.cpp:[m[K In member function ‘[01m[Kbool statemachine::EgoPlannerWrapper::init(double, double, double, double, double, double, double)[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/egoplanner_wrapper.cpp:111:53:[m[K [01;31m[Kerror: [m[K‘[01m[KMarkerArray[m[K’ is not a member of ‘[01m[Kvisualization_msgs[m[K’; did you mean ‘[01m[KMarkerPtr[m[K’?
+  111 |     obs_vis_pub_ = nh.advertise<visualization_msgs::[01;31m[KMarkerArray[m[K>(
+      |                                                     [01;31m[K^~~~~~~~~~~[m[K
+      |                                                     [32m[KMarkerPtr[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/egoplanner_wrapper.cpp:111:53:[m[K [01;31m[Kerror: [m[K‘[01m[KMarkerArray[m[K’ is not a member of ‘[01m[Kvisualization_msgs[m[K’; did you mean ‘[01m[KMarkerPtr[m[K’?
+  111 |     obs_vis_pub_ = nh.advertise<visualization_msgs::[01;31m[KMarkerArray[m[K>(
+      |                                                     [01;31m[K^~~~~~~~~~~[m[K
+      |                                                     [32m[KMarkerPtr[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/egoplanner_wrapper.cpp:112:45:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kros::NodeHandle::advertise<<expression error> >(const char [25], int, bool)[m[K’
+  112 |         "egoplanner_obstacles_vis", 10, true[01;31m[K)[m[K;  // latch=true
+      |                                             [01;31m[K^[m[K
+In file included from [01m[K/opt/ros/noetic/include/ros/ros.h:45[m[K,
+                 from [01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/include/state_machine/egoplanner_wrapper.h:29[m[K,
+                 from [01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/egoplanner_wrapper.cpp:14[m[K:
+[01m[K/opt/ros/noetic/include/ros/node_handle.h:249:15:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class M> ros::Publisher ros::NodeHandle::advertise(const string&, uint32_t, bool)[m[K’
+  249 |     Publisher [01;36m[Kadvertise[m[K(const std::string& topic, uint32_t queue_size, bool latch = false)
+      |               [01;36m[K^~~~~~~~~[m[K
+[01m[K/opt/ros/noetic/include/ros/node_handle.h:249:15:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/egoplanner_wrapper.cpp:112:45:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  112 |         "egoplanner_obstacles_vis", 10, true[01;31m[K)[m[K;  // latch=true
+      |                                             [01;31m[K^[m[K
+In file included from [01m[K/opt/ros/noetic/include/ros/ros.h:45[m[K,
+                 from [01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/include/state_machine/egoplanner_wrapper.h:29[m[K,
+                 from [01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/egoplanner_wrapper.cpp:14[m[K:
+[01m[K/opt/ros/noetic/include/ros/node_handle.h:315:13:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class M> ros::Publisher ros::NodeHandle::advertise(const string&, uint32_t, const SubscriberStatusCallback&, const SubscriberStatusCallback&, const VoidConstPtr&, bool)[m[K’
+  315 |   Publisher [01;36m[Kadvertise[m[K(const std::string& topic, uint32_t queue_size,
+      |             [01;36m[K^~~~~~~~~[m[K
+[01m[K/opt/ros/noetic/include/ros/node_handle.h:315:13:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/egoplanner_wrapper.cpp:112:45:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  112 |         "egoplanner_obstacles_vis", 10, true[01;31m[K)[m[K;  // latch=true
+      |                                             [01;31m[K^[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/state_machine.cpp:[m[K In member function ‘[01m[Kvoid statemachine::StateMachine::updateState()[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/state_machine.cpp:127:9:[m[K [01;35m[Kwarning: [m[Kthis ‘[01m[Kif[m[K’ clause does not guard... [[01;35m[K-Wmisleading-indentation[m[K]
+  127 |         [01;35m[Kif[m[K(getInput() == 0)
+      |         [01;35m[K^~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/state_machine.cpp:129:13:[m[K [01;36m[Knote: [m[K...this statement, but the latter is misleadingly indented as if it were guarded by the ‘[01m[Kif[m[K’
+  129 |             [01;36m[Kcontroller_activation_[m[K.data = true;
+      |             [01;36m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/state_machine.cpp:434:63:[m[K [01;31m[Kerror: [m[K‘[01m[Kvoid statemachine::EgoPlannerWrapper::publishObstacleVisualization()[m[K’ is private within this context
+  434 |             egoplanner_wrapper_->publishObstacleVisualization([01;31m[K)[m[K;  // 【新增】同步发布障碍物可视化
+      |                                                               [01;31m[K^[m[K
+In file included from [01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/include/state_machine/state_machine.h:74[m[K,
+                 from [01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/state_machine.cpp:43[m[K:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/include/state_machine/egoplanner_wrapper.h:191:10:[m[K [01;36m[Knote: [m[Kdeclared private here
+  191 |     void [01;36m[KpublishObstacleVisualization[m[K();
+      |          [01;36m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/egoplanner_wrapper.cpp:[m[K In member function ‘[01m[Kvoid statemachine::EgoPlannerWrapper::publishObstacleVisualization()[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/egoplanner_wrapper.cpp:566:25:[m[K [01;31m[Kerror: [m[K‘[01m[KMarkerArray[m[K’ is not a member of ‘[01m[Kvisualization_msgs[m[K’; did you mean ‘[01m[KMarkerPtr[m[K’?
+  566 |     visualization_msgs::[01;31m[KMarkerArray[m[K marker_array;
+      |                         [01;31m[K^~~~~~~~~~~[m[K
+      |                         [32m[KMarkerPtr[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/egoplanner_wrapper.cpp:567:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kmarker_array[m[K’ was not declared in this scope
+  567 |     [01;31m[Kmarker_array[m[K.markers.reserve(obstacles_.size());
+      |     [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/egoplanner_wrapper.cpp:[m[K In member function ‘[01m[Kbool statemachine::EgoPlannerWrapper::getSetpointAtTime(double, controller_msgs::FlatTarget&)[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/egoplanner_wrapper.cpp:820:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<ego_planner::PathPoint>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  820 |     for (int i = 0; [01;35m[Ki < trajectory_points_.size() - 1[m[K; ++i)
+      |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/egoplanner_wrapper.cpp:[m[K In member function ‘[01m[Kbool statemachine::EgoPlannerWrapper::getLocalTargetFromPath(double, Eigen::Vector3d&, Eigen::Vector3d&)[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/egoplanner_wrapper.cpp:988:44:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K-Wsign-compare[m[K]
+  988 |       const Eigen::Vector3d& wp_start = ([01;35m[Ki == closest_seg[m[K) ? current_point : global_waypoints_[i];
+      |                                          [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/state_machine.cpp:[m[K In member function ‘[01m[Kvoid statemachine::StateMachine::getKeyboardInput()[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/state_machine.cpp:977:9:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kinput[m[K’ [[01;35m[K-Wunused-variable[m[K]
+  977 |     int [01;35m[Kinput[m[K;
+      |         [01;35m[K^~~~~[m[K
+make[2]: *** [CMakeFiles/state_machine.dir/build.make:90：CMakeFiles/state_machine.dir/src/egoplanner_wrapper.cpp.o] 错误 1
+make[2]: *** 正在等待未完成的任务....
+make[2]: *** [CMakeFiles/state_machine.dir/build.make:76：CMakeFiles/state_machine.dir/src/state_machine.cpp.o] 错误 1
+make[1]: *** [CMakeFiles/Makefile2:2702：CMakeFiles/state_machine.dir/all] 错误 2
+make: *** [Makefile:146：all] 错误 2

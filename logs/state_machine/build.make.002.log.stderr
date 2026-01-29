@@ -1,0 +1,75 @@
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp: In member function ‘void statemachine::StateMachine::updateState()’:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:437:36: error: qualified-id in declaration before ‘(’ token
+  437 |   void StateMachine::publishCommand()
+      |                                    ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:526:38: error: qualified-id in declaration before ‘(’ token
+  526 |   void StateMachine::sendNextWaypoint(int index)
+      |                                      ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:542:35: error: qualified-id in declaration before ‘(’ token
+  542 |   void StateMachine::readWaypoints()
+      |                                   ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:593:35: error: qualified-id in declaration before ‘(’ token
+  593 |   bool StateMachine::wpConvergence(geometry_msgs::PoseStamped pose1, geometry_msgs::PoseStamped pose2)
+      |                                   ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:614:31: error: qualified-id in declaration before ‘(’ token
+  614 |   bool StateMachine::wpStopped()
+      |                               ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:639:37: error: qualified-id in declaration before ‘(’ token
+  639 |   double StateMachine::timeToContact(geometry_msgs::PoseStamped pose1, geometry_msgs::PoseStamped pose2)
+      |                                     ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:677:35: error: qualified-id in declaration before ‘(’ token
+  677 |   void StateMachine::initializeFCU()
+      |                                   ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:727:42: error: qualified-id in declaration before ‘(’ token
+  727 |   void StateMachine::initializePublishers()
+      |                                          ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:745:43: error: qualified-id in declaration before ‘(’ token
+  745 |   void StateMachine::initializeSubscribers()
+      |                                           ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:764:40: error: qualified-id in declaration before ‘(’ token
+  764 |   void StateMachine::initializeServices()
+      |                                        ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:783:42: error: qualified-id in declaration before ‘(’ token
+  783 |   void StateMachine::initializeParameters()
+      |                                          ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:880:29: error: qualified-id in declaration before ‘(’ token
+  880 |   int StateMachine::getInput()
+      |                             ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:889:42: error: qualified-id in declaration before ‘(’ token
+  889 |   void StateMachine::requestKeyboardInput()
+      |                                          ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:898:30: error: qualified-id in declaration before ‘(’ token
+  898 |   void StateMachine::setInput(int input)
+      |                              ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:905:38: error: qualified-id in declaration before ‘(’ token
+  905 |   void StateMachine::getKeyboardInput()
+      |                                      ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:915:38: error: qualified-id in declaration before ‘(’ token
+  915 |   void StateMachine::goalPoseCallback(const geometry_msgs::PoseStamped::ConstPtr &msg)
+      |                                      ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:929:42: error: qualified-id in declaration before ‘(’ token
+  929 |   void StateMachine::initializeEgoPlanner()
+      |                                          ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:966:43: error: qualified-id in declaration before ‘(’ token
+  966 |   void StateMachine::updateEgoPlannerState()
+      |                                           ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:1082:49: error: qualified-id in declaration before ‘(’ token
+ 1082 |   void StateMachine::publishEgoPlannerTrajectory()
+      |                                                 ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:1111:1: error: expected ‘}’ at end of input
+ 1111 | } // namespace statemachine
+      | ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:118:3: note: to match this ‘{’
+  118 |   {
+      |   ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp: At global scope:
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:1111:1: error: expected ‘}’ at end of input
+ 1111 | } // namespace statemachine
+      | ^
+/home/yy/UAV/state-planner_ws/state-planner_ego3.0/src/sloth-core/state_machine/src/state_machine.cpp:50:1: note: to match this ‘{’
+   50 | {
+      | ^
+make[2]: *** [CMakeFiles/state_machine.dir/build.make:76: CMakeFiles/state_machine.dir/src/state_machine.cpp.o] Error 1
+make[2]: *** Waiting for unfinished jobs....
+make[1]: *** [CMakeFiles/Makefile2:2647: CMakeFiles/state_machine.dir/all] Error 2
+make: *** [Makefile:146: all] Error 2

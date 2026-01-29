@@ -1,0 +1,107 @@
+[  0%] Built target roscpp_generate_messages_cpp
+[  0%] Built target roscpp_generate_messages_eus
+[  0%] Built target roscpp_generate_messages_lisp
+[  0%] Built target roscpp_generate_messages_nodejs
+[  9%] Built target rosgraph_msgs_generate_messages_eus
+[  9%] Built target local_map
+[  9%] Built target roscpp_generate_messages_py
+[  9%] Built target rosgraph_msgs_generate_messages_lisp
+[  9%] Built target rosgraph_msgs_generate_messages_nodejs
+[  9%] Built target rosgraph_msgs_generate_messages_py
+[  9%] Built target rosgraph_msgs_generate_messages_cpp
+[  9%] Built target std_msgs_generate_messages_cpp
+[  9%] Built target std_msgs_generate_messages_eus
+[  9%] Built target std_msgs_generate_messages_py
+[  9%] Built target std_msgs_generate_messages_lisp
+[  9%] Built target std_msgs_generate_messages_nodejs
+[  9%] Built target geometry_msgs_generate_messages_eus
+[  9%] Built target tf_generate_messages_lisp
+[  9%] Built target tf_generate_messages_eus
+[  9%] Built target tf_generate_messages_cpp
+[  9%] Built target geometry_msgs_generate_messages_lisp
+[  9%] Built target tf_generate_messages_py
+[  9%] Built target geometry_msgs_generate_messages_cpp
+[  9%] Built target tf_generate_messages_nodejs
+[  9%] Built target sensor_msgs_generate_messages_cpp
+[  9%] Built target geometry_msgs_generate_messages_nodejs
+[  9%] Built target sensor_msgs_generate_messages_eus
+[  9%] Built target sensor_msgs_generate_messages_lisp
+[  9%] Built target sensor_msgs_generate_messages_nodejs
+[  9%] Built target actionlib_generate_messages_eus
+[  9%] Built target geometry_msgs_generate_messages_py
+[  9%] Built target actionlib_msgs_generate_messages_cpp
+[  9%] Built target actionlib_generate_messages_cpp
+[  9%] Built target sensor_msgs_generate_messages_py
+[  9%] Built target actionlib_generate_messages_py
+[  9%] Built target actionlib_msgs_generate_messages_eus
+[  9%] Built target actionlib_generate_messages_nodejs
+[  9%] Built target actionlib_msgs_generate_messages_py
+[  9%] Built target actionlib_msgs_generate_messages_lisp
+[  9%] Built target tf2_msgs_generate_messages_cpp
+[  9%] Built target actionlib_generate_messages_lisp
+[  9%] Built target tf2_msgs_generate_messages_eus
+[  9%] Built target tf2_msgs_generate_messages_lisp
+[  9%] Built target tf2_msgs_generate_messages_nodejs
+[  9%] Built target actionlib_msgs_generate_messages_nodejs
+[  9%] Built target tf2_msgs_generate_messages_py
+[  9%] Built target diagnostic_msgs_generate_messages_lisp
+[  9%] Built target diagnostic_msgs_generate_messages_cpp
+[  9%] Built target diagnostic_msgs_generate_messages_eus
+[  9%] Built target diagnostic_msgs_generate_messages_nodejs
+[  9%] Built target diagnostic_msgs_generate_messages_py
+[  9%] Built target geographic_msgs_generate_messages_cpp
+[  9%] Built target geographic_msgs_generate_messages_eus
+[  9%] Built target geographic_msgs_generate_messages_nodejs
+[  9%] Built target uuid_msgs_generate_messages_eus
+[  9%] Built target uuid_msgs_generate_messages_cpp
+[  9%] Built target geographic_msgs_generate_messages_py
+[  9%] Built target uuid_msgs_generate_messages_lisp
+[  9%] Built target mavros_msgs_generate_messages_cpp
+[  9%] Built target geographic_msgs_generate_messages_lisp
+[  9%] Built target uuid_msgs_generate_messages_nodejs
+[  9%] Built target mavros_msgs_generate_messages_eus
+[  9%] Built target mavros_msgs_generate_messages_lisp
+[  9%] Built target uuid_msgs_generate_messages_py
+[  9%] Built target mavros_msgs_generate_messages_nodejs
+[  9%] Built target mavros_msgs_generate_messages_py
+[  9%] Built target nav_msgs_generate_messages_cpp
+[  9%] Built target trajectory_msgs_generate_messages_cpp
+[  9%] Built target trajectory_msgs_generate_messages_lisp
+[  9%] Built target nav_msgs_generate_messages_py
+[  9%] Built target nav_msgs_generate_messages_lisp
+[  9%] Built target trajectory_msgs_generate_messages_nodejs
+[  9%] Built target nav_msgs_generate_messages_nodejs
+[  9%] Built target trajectory_msgs_generate_messages_eus
+[  9%] Built target nav_msgs_generate_messages_eus
+[  9%] Built target visualization_msgs_generate_messages_eus
+[  9%] Built target visualization_msgs_generate_messages_cpp
+[  9%] Built target visualization_msgs_generate_messages_lisp
+[  9%] Built target trajectory_msgs_generate_messages_py
+[  9%] Built target controller_msgs_generate_messages_eus
+[  9%] Built target controller_msgs_generate_messages_nodejs
+[  9%] Built target controller_msgs_generate_messages_py
+[  9%] Built target visualization_msgs_generate_messages_py
+[  9%] Built target controller_msgs_generate_messages_lisp
+[  9%] Built target controller_msgs_generate_messages_cpp
+[  9%] Built target visualization_msgs_generate_messages_nodejs
+[ 18%] Built target path_searching
+[ 36%] Built target bspline_opt
+[ 40%] [32mBuilding CXX object CMakeFiles/state_machine.dir/src/objplanner_wrapper.cpp.o[0m
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:[m[K In member function ‘[01m[Kvoid statemachine::ObjPlannerWrapper::updateObstacles(const std::vector<geometry_msgs::Vector3_<std::allocator<void> > >&, const Vector3d&)[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:428:10:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kmap_reset[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+  428 |     bool [01;35m[Kmap_reset[m[K = false;
+      |          [01;35m[K^~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:[m[K In member function ‘[01m[Kvoid statemachine::ObjPlannerWrapper::updateObstacles(const std::vector<statemachine::ObjPlannerWrapper::BoxObstacle>&, const std::vector<statemachine::ObjPlannerWrapper::SphereObstacle>&, const Vector3d&)[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:517:10:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kmap_reset[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+  517 |     bool [01;35m[Kmap_reset[m[K = false;
+      |          [01;35m[K^~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:[m[K In member function ‘[01m[Kbool statemachine::ObjPlannerWrapper::getSetpointAtTime(double, controller_msgs::FlatTarget&)[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:1240:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<obj_planner::PathPoint>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+ 1240 |     for (int i = 0; [01;35m[Ki < trajectory_points_.size() - 1[m[K; ++i)
+      |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:[m[K In member function ‘[01m[Kbool statemachine::ObjPlannerWrapper::getLocalTargetFromPath(double, Eigen::Vector3d&, Eigen::Vector3d&)[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_obj6.0/src/sloth-core/state_machine/src/objplanner_wrapper.cpp:1410:44:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K-Wsign-compare[m[K]
+ 1410 |       const Eigen::Vector3d& wp_start = ([01;35m[Ki == closest_seg[m[K) ? current_point : global_waypoints_[i];
+      |                                          [01;35m[K~~^~~~~~~~~~~~~~[m[K
+[ 45%] [32m[1mLinking CXX executable /home/yy/UAV/state-planner_ws/state-planner_obj6.0/devel/lib/state_machine/state_machine[0m
+[100%] Built target state_machine

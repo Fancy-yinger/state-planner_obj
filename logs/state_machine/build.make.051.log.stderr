@@ -1,0 +1,109 @@
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:[m[K In member function ‘[01m[Kvoid SDFMap::updateESDF3d()[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:352:5:[m[K [01;35m[Kwarning: [m[Kthis ‘[01m[Kfor[m[K’ clause does not guard... [[01;35m[K-Wmisleading-indentation[m[K]
+  352 |     [01;35m[Kfor[m[K (int y = esdf_min_(1); y <= esdf_max_(1); ++y)
+      |     [01;35m[K^~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:363:7:[m[K [01;36m[Knote: [m[K...this statement, but the latter is misleadingly indented as if it were guarded by the ‘[01m[Kfor[m[K’
+  363 |       [01;36m[Kauto[m[K t2 = std::chrono::high_resolution_clock::now(); // 【新增】结束计时
+      |       [01;36m[K^~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:[m[K In member function ‘[01m[Kvoid SDFMap::raycastProcess()[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:650:10:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kmax_x[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+  650 |   double [01;35m[Kmax_x[m[K, max_y, max_z, min_x, min_y, min_z;
+      |          [01;35m[K^~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:650:17:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kmax_y[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+  650 |   double max_x, [01;35m[Kmax_y[m[K, max_z, min_x, min_y, min_z;
+      |                 [01;35m[K^~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:650:24:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kmax_z[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+  650 |   double max_x, max_y, [01;35m[Kmax_z[m[K, min_x, min_y, min_z;
+      |                        [01;35m[K^~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:650:31:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kmin_x[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+  650 |   double max_x, max_y, max_z, [01;35m[Kmin_x[m[K, min_y, min_z;
+      |                               [01;35m[K^~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:650:38:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kmin_y[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+  650 |   double max_x, max_y, max_z, min_x, [01;35m[Kmin_y[m[K, min_z;
+      |                                      [01;35m[K^~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:650:45:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kmin_z[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+  650 |   double max_x, max_y, max_z, min_x, min_y, [01;35m[Kmin_z[m[K;
+      |                                             [01;35m[K^~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:[m[K In member function ‘[01m[Kvoid SDFMap::checkDist()[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/plan_env/src/sdf_map.cpp:857:16:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kdist[m[K’ [[01;35m[K-Wunused-variable[m[K]
+  857 |         double [01;35m[Kdist[m[K = getDistWithGradTrilinear(pos, grad);
+      |                [01;35m[K^~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/plan_manage/src/planning_thread.cpp:[m[K In function ‘[01m[Kbool getStateFromTrajectory(const std::vector<ego_planner::PathPoint>&, double, Eigen::Vector3d&, Eigen::Vector3d&, Eigen::Vector3d&)[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/plan_manage/src/planning_thread.cpp:318:13:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<ego_planner::PathPoint>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  318 |     if ([01;35m[Kidx >= trajectory.size() - 1[m[K) idx = trajectory.size() - 2;
+      |         [01;35m[K~~~~^~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/plan_manage/src/real_time_planner.cpp:[m[K In member function ‘[01m[Kbool ego_planner::RealTimePlanner::performReplanning(const Vector3d&, const Vector3d&, const Vector3d&)[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/plan_manage/src/real_time_planner.cpp:139:10:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Ktotal_start[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+  139 |     auto [01;35m[Ktotal_start[m[K = std::chrono::high_resolution_clock::now();
+      |          [01;35m[K^~~~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/plan_manage/src/control_thread.cpp:[m[K In function ‘[01m[Kvoid ControlLoop(std::shared_ptr<IOAdapter>, std::shared_ptr<SharedContext>, Eigen::Vector3d)[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/plan_manage/src/control_thread.cpp:263:26:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Khas_new_traj[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+  263 |                     bool [01;35m[Khas_new_traj[m[K = false;
+      |                          [01;35m[K^~~~~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/bspline_opt/src/bspline_optimizer.cpp:[m[K In member function ‘[01m[Kstd::vector<std::vector<Eigen::Matrix<double, 3, 1> > > ego_planner::BsplineOptimizer::initControlPoints(Eigen::MatrixXd&, bool)[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/bspline_opt/src/bspline_optimizer.cpp:61:16:[m[K [01;35m[Kwarning: [m[K‘[01m[Kout_id[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]
+   61 |     int in_id, [01;35m[Kout_id[m[K;
+      |                [01;35m[K^~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/bspline_opt/src/bspline_optimizer.cpp:61:9:[m[K [01;35m[Kwarning: [m[K‘[01m[Kin_id[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]
+   61 |     int [01;35m[Kin_id[m[K, out_id;
+      |         [01;35m[K^~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/plan_manage/src/real_time_planner.cpp:[m[K In member function ‘[01m[Kvoid ego_planner::RealTimePlanner::exportDataForPython(const std::vector<ego_planner::PathPoint>&, const std::vector<ego_planner::PathPoint>&, const std::vector<ego_planner::Object3d>&)[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/plan_manage/src/real_time_planner.cpp:639:11:[m[K [01;35m[Kwarning: [m[Kignoring return value of ‘[01m[Kint system(const char*)[m[K’, declared with attribute warn_unused_result [[01;35m[K-Wunused-result[m[K]
+  639 |     [01;35m[Ksystem(command.c_str())[m[K;
+      |     [01;35m[K~~~~~~^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/plan_manage/src/real_time_planner.cpp:649:11:[m[K [01;35m[Kwarning: [m[Kignoring return value of ‘[01m[Kint system(const char*)[m[K’, declared with attribute warn_unused_result [[01;35m[K-Wunused-result[m[K]
+  649 |     [01;35m[Ksystem(command.c_str())[m[K;
+      |     [01;35m[K~~~~~~^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/egoplanner_wrapper.cpp:[m[K In member function ‘[01m[Kvoid statemachine::EgoPlannerWrapper::updateObstacles(const std::vector<geometry_msgs::Vector3_<std::allocator<void> > >&, const Vector3d&)[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/egoplanner_wrapper.cpp:150:10:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kmap_reset[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+  150 |     bool [01;35m[Kmap_reset[m[K = false;
+      |          [01;35m[K^~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/egoplanner_wrapper.cpp:[m[K In member function ‘[01m[Kvoid statemachine::EgoPlannerWrapper::updateObstacles(const std::vector<statemachine::EgoPlannerWrapper::BoxObstacle>&, const std::vector<statemachine::EgoPlannerWrapper::SphereObstacle>&, const Vector3d&)[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/egoplanner_wrapper.cpp:228:10:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kmap_reset[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+  228 |     bool [01;35m[Kmap_reset[m[K = false;
+      |          [01;35m[K^~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/egoplanner_wrapper.cpp:[m[K In member function ‘[01m[Kbool statemachine::EgoPlannerWrapper::getSetpointAtTime(double, controller_msgs::FlatTarget&)[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/egoplanner_wrapper.cpp:693:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<ego_planner::PathPoint>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K-Wsign-compare[m[K]
+  693 |     for (int i = 0; [01;35m[Ki < trajectory_points_.size() - 1[m[K; ++i)
+      |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/egoplanner_wrapper.cpp:729:12:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kyaw[m[K’ set but not used [[01;35m[K-Wunused-but-set-variable[m[K]
+  729 |     double [01;35m[Kyaw[m[K = p0.yaw;
+      |            [01;35m[K^~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:[m[K In member function ‘[01m[Kvoid ego_planner::UniformBspline::getMeanAndMaxVel(double&, double&)[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:336:27:[m[K [01;35m[Kwarning: [m[K‘[01m[Ktmp[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]
+  336 |     for (double t = tm; [01;35m[Kt <= tmp[m[K; t += 0.01)
+      |                         [01;35m[K~~^~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:336:27:[m[K [01;35m[Kwarning: [m[K‘[01m[Ktm[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:[m[K In member function ‘[01m[Kvoid ego_planner::UniformBspline::getMeanAndMaxAcc(double&, double&)[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:362:27:[m[K [01;35m[Kwarning: [m[K‘[01m[Ktmp[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]
+  362 |     for (double t = tm; [01;35m[Kt <= tmp[m[K; t += 0.01)
+      |                         [01;35m[K~~^~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:362:27:[m[K [01;35m[Kwarning: [m[K‘[01m[Ktm[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/state_machine.cpp:[m[K In member function ‘[01m[Kvoid statemachine::StateMachine::updateState()[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/state_machine.cpp:127:9:[m[K [01;35m[Kwarning: [m[Kthis ‘[01m[Kif[m[K’ clause does not guard... [[01;35m[K-Wmisleading-indentation[m[K]
+  127 |         [01;35m[Kif[m[K(getInput() == 0)
+      |         [01;35m[K^~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/state_machine.cpp:129:13:[m[K [01;36m[Knote: [m[K...this statement, but the latter is misleadingly indented as if it were guarded by the ‘[01m[Kif[m[K’
+  129 |             [01;36m[Kcontroller_activation_[m[K.data = true;
+      |             [01;36m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/state_machine.cpp:[m[K In member function ‘[01m[Kvoid statemachine::StateMachine::getKeyboardInput()[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/state_machine/src/state_machine.cpp:976:9:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kinput[m[K’ [[01;35m[K-Wunused-variable[m[K]
+  976 |     int [01;35m[Kinput[m[K;
+      |         [01;35m[K^~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/bspline_opt/src/bspline_optimizer.cpp:[m[K In member function ‘[01m[Kstd::vector<std::vector<Eigen::Matrix<double, 3, 1> > > ego_planner::BsplineOptimizer::initControlPoints(Eigen::MatrixXd&, bool)[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/bspline_opt/src/bspline_optimizer.cpp:61:16:[m[K [01;35m[Kwarning: [m[K‘[01m[Kout_id[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]
+   61 |     int in_id, [01;35m[Kout_id[m[K;
+      |                [01;35m[K^~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/bspline_opt/src/bspline_optimizer.cpp:61:9:[m[K [01;35m[Kwarning: [m[K‘[01m[Kin_id[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]
+   61 |     int [01;35m[Kin_id[m[K, out_id;
+      |         [01;35m[K^~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:[m[K In member function ‘[01m[Kvoid ego_planner::UniformBspline::getMeanAndMaxVel(double&, double&)[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:336:27:[m[K [01;35m[Kwarning: [m[K‘[01m[Ktmp[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]
+  336 |     for (double t = tm; [01;35m[Kt <= tmp[m[K; t += 0.01)
+      |                         [01;35m[K~~^~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:336:27:[m[K [01;35m[Kwarning: [m[K‘[01m[Ktm[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:[m[K In member function ‘[01m[Kvoid ego_planner::UniformBspline::getMeanAndMaxAcc(double&, double&)[m[K’:
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:362:27:[m[K [01;35m[Kwarning: [m[K‘[01m[Ktmp[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]
+  362 |     for (double t = tm; [01;35m[Kt <= tmp[m[K; t += 0.01)
+      |                         [01;35m[K~~^~~~~~[m[K
+[01m[K/home/yy/UAV/state-planner_ws/state-planner_ego4.3/src/sloth-core/egoplanner/bspline_opt/src/uniform_bspline.cpp:362:27:[m[K [01;35m[Kwarning: [m[K‘[01m[Ktm[m[K’ may be used uninitialized in this function [[01;35m[K-Wmaybe-uninitialized[m[K]
